@@ -1,0 +1,8 @@
+{"time":"2026-01-19T03:55:43.603986207Z","level":"INFO","msg":"stream: starting","core version":"0.19.11","symlink path":"/home/raymond112514/SimplerEnv/simpler_env/wandb/run-20260119_035543-i5nfxz74/logs/debug-core.log"}
+{"time":"2026-01-19T03:55:43.905071782Z","level":"INFO","msg":"created new stream","id":"i5nfxz74"}
+{"time":"2026-01-19T03:55:43.905147485Z","level":"INFO","msg":"stream: started","id":"i5nfxz74"}
+{"time":"2026-01-19T03:55:43.905200896Z","level":"INFO","msg":"writer: Do: started","stream_id":"i5nfxz74"}
+{"time":"2026-01-19T03:55:43.905217898Z","level":"INFO","msg":"sender: started","stream_id":"i5nfxz74"}
+{"time":"2026-01-19T03:55:43.905228428Z","level":"INFO","msg":"handler: started","stream_id":"i5nfxz74"}
+{"time":"2026-01-19T03:55:44.107398773Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-01-19T03:55:44.108588221Z","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}

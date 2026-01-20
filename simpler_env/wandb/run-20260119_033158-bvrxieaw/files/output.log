@@ -1,0 +1,130 @@
+/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.get_language_instruction to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.get_language_instruction` for environment variables or `env.get_wrapper_attr('get_language_instruction')` that will search the reminding wrappers.[0m
+  logger.warn(
+env class: <class 'simpler_env.wrappers.residual_octo_wrapper.SimplerEnvGymWrapper'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'simpler_env.wrappers.residual_octo_wrapper.SimplerEnvGymWrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
+Is instance: True
+Fetching 8 files: 100%|█████████████████████████████████████████████████████████████████████████████████████████| 8/8 [00:00<00:00, 31359.28it/s]
+WARNING:jax._src.xla_bridge:CUDA backend failed to initialize: Found cuDNN version 0, but JAX was built against version 8600, which is newer. The copy of cuDNN that is installed must be at least as new as the version against which JAX was built. (Set TF_CPP_MIN_LOG_LEVEL=0 and rerun for more info.)
+TensorFlow and JAX classes are deprecated and will be removed in Transformers v5. We recommend migrating to PyTorch classes or pinning your version of Transformers.
+/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.get_language_instruction to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.get_language_instruction` for environment variables or `env.get_wrapper_attr('get_language_instruction')` that will search the reminding wrappers.[0m
+  logger.warn(
+/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet18_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet18_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loaded 1 Octo model(s): octo-small with policy setup: widowx_bridge
+Language instruction: put eggplant into yellow basket
+Environment created: widowx_put_eggplant_in_basket
+Observation space: Box(-inf, inf, (519,), float32)
+Action space: Box([-1.        -1.        -1.        -1.5707964 -1.5707964 -1.5707964
+ -1.       ], [1.        1.        1.        1.5707964 1.5707964 1.5707964 1.       ], (7,), float32)
+Initialized classifier: obs_dim=512, action_dim=7
+Using classifier for reward shaping
+Using cuda device
+env class: <class 'simpler_env.wrappers.residual_octo_wrapper.SimplerEnvGymWrapper'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'simpler_env.wrappers.residual_octo_wrapper.SimplerEnvGymWrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
+Is instance: True
+Fetching 8 files: 100%|█████████████████████████████████████████████████████████████████████████████████████████| 8/8 [00:00<00:00, 30066.70it/s]
+Loaded 1 Octo model(s): octo-small with policy setup: widowx_bridge
+Language instruction: put eggplant into yellow basket
+
+==================================================
+Collecting initial rollouts with zero residual (Octo only)
+==================================================
+Collecting rollout 1/20
+/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.robot_uid to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.robot_uid` for environment variables or `env.get_wrapper_attr('robot_uid')` that will search the reminding wrappers.[0m
+  logger.warn(
+WARNING:root:'observations' is missing items compared to example_batch: {'pad_mask_dict/proprio', 'pad_mask_dict/image_primary', 'image_wrist', 'pad_mask_dict/timestep', 'pad_mask_dict/image_wrist', 'proprio', 'timestep'}
+WARNING:root:No pad_mask_dict found. Nothing will be masked.
+WARNING:root:Skipping observation tokenizer: obs_wrist
+WARNING:root:'observations' is missing items compared to example_batch: {'pad_mask_dict/proprio', 'pad_mask_dict/image_primary', 'image_wrist', 'pad_mask_dict/timestep', 'pad_mask_dict/image_wrist', 'proprio', 'timestep'}
+WARNING:root:No pad_mask_dict found. Nothing will be masked.
+WARNING:root:Skipping observation tokenizer: obs_wrist
+Rollout 1 success rate: [False]
+Collecting rollout 2/20
+Rollout 2 success rate: [False]
+Collecting rollout 3/20
+Rollout 3 success rate: [False]
+Collecting rollout 4/20
+Rollout 4 success rate: [False]
+Collecting rollout 5/20
+Rollout 5 success rate: [False]
+Collecting rollout 6/20
+Rollout 6 success rate: [False]
+Collecting rollout 7/20
+Rollout 7 success rate: [False]
+Collecting rollout 8/20
+Rollout 8 success rate: [False]
+Collecting rollout 9/20
+Rollout 9 success rate: [False]
+Collecting rollout 10/20
+Rollout 10 success rate: [False]
+Collecting rollout 11/20
+Rollout 11 success rate: [ True]
+Collecting rollout 12/20
+Rollout 12 success rate: [False]
+Collecting rollout 13/20
+Rollout 13 success rate: [False]
+Collecting rollout 14/20
+Rollout 14 success rate: [False]
+Collecting rollout 15/20
+Rollout 15 success rate: [ True]
+Collecting rollout 16/20
+Rollout 16 success rate: [False]
+Collecting rollout 17/20
+Rollout 17 success rate: [ True]
+Collecting rollout 18/20
+Rollout 18 success rate: [ True]
+Collecting rollout 19/20
+Rollout 19 success rate: [False]
+Collecting rollout 20/20
+Rollout 20 success rate: [ True]
+Rollout success rate: 25.00%
+
+==================================================
+Populating label buffer and training classifier on initial rollouts
+==================================================
+Label buffer size: 2004 (success: 204, failed: 1800)
+Training classifier...
+Classifier step 0: loss = 0.6942
+Classifier step 1: loss = 0.6933
+Classifier step 2: loss = 0.6931
+Classifier step 3: loss = 0.6937
+Classifier step 4: loss = 0.6932
+Classifier step 5: loss = 0.6934
+Classifier step 6: loss = 0.6907
+Classifier step 7: loss = 0.6922
+Classifier step 8: loss = 0.6924
+Classifier step 9: loss = 0.6930
+Classifier training complete
+
+==================================================
+Starting training
+==================================================
+Logging to ./logs/sac_simpler_env/SAC_5
+Traceback (most recent call last):
+  File "/home/raymond112514/SimplerEnv/simpler_env/train_residual_octo_shaped.py", line 459, in <module>
+    main()
+  File "/home/raymond112514/SimplerEnv/simpler_env/train_residual_octo_shaped.py", line 448, in main
+    model.learn(
+  File "/home/raymond112514/SimplerEnv/stable_baselines3/stable_baselines3/sac/sac.py", line 369, in learn
+    return super().learn(
+  File "/home/raymond112514/SimplerEnv/stable_baselines3/stable_baselines3/common/off_policy_algorithm.py", line 352, in learn
+    self.train(batch_size=self.batch_size, gradient_steps=gradient_steps)
+  File "/home/raymond112514/SimplerEnv/stable_baselines3/stable_baselines3/sac/sac.py", line 301, in train
+    shaped_rewards, shaped_rewards_stats = self.label_rewards(replay_data)
+  File "/home/raymond112514/SimplerEnv/stable_baselines3/stable_baselines3/sac/sac.py", line 384, in label_rewards
+    rewards = self.classifier.rewards(obs, actions).unsqueeze(1)
+  File "/home/raymond112514/SimplerEnv/simpler_env/classifier/classifier.py", line 54, in rewards
+    logits = self.forward(obs, action).squeeze(-1)
+  File "/home/raymond112514/SimplerEnv/simpler_env/classifier/classifier.py", line 33, in forward
+    x = layer(x)
+  File "/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1775, in _wrapped_call_impl
+    return self._call_impl(*args, **kwargs)
+  File "/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/torch/nn/modules/module.py", line 1786, in _call_impl
+    return forward_call(*args, **kwargs)
+  File "/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/torch/nn/modules/linear.py", line 134, in forward
+    return F.linear(input, self.weight, self.bias)
+RuntimeError: mat1 and mat2 shapes cannot be multiplied (256x526 and 519x256)

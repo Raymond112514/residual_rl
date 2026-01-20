@@ -1,0 +1,136 @@
+/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.get_language_instruction to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.get_language_instruction` for environment variables or `env.get_wrapper_attr('get_language_instruction')` that will search the reminding wrappers.[0m
+  logger.warn(
+env class: <class 'simpler_env.wrappers.residual_octo_wrapper.SimplerEnvGymWrapper'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'simpler_env.wrappers.residual_octo_wrapper.SimplerEnvGymWrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
+Is instance: True
+Fetching 8 files: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████| 8/8 [00:00<00:00, 33825.03it/s]
+WARNING:jax._src.xla_bridge:CUDA backend failed to initialize: Found cuDNN version 0, but JAX was built against version 8600, which is newer. The copy of cuDNN that is installed must be at least as new as the version against which JAX was built. (Set TF_CPP_MIN_LOG_LEVEL=0 and rerun for more info.)
+TensorFlow and JAX classes are deprecated and will be removed in Transformers v5. We recommend migrating to PyTorch classes or pinning your version of Transformers.
+/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.get_language_instruction to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.get_language_instruction` for environment variables or `env.get_wrapper_attr('get_language_instruction')` that will search the reminding wrappers.[0m
+  logger.warn(
+/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet18_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet18_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loaded 1 Octo model(s): octo-small with policy setup: widowx_bridge
+Language instruction: put eggplant into yellow basket
+Environment created: widowx_put_eggplant_in_basket
+Observation space: Box(-inf, inf, (519,), float32)
+Action space: Box([-1.        -1.        -1.        -1.5707964 -1.5707964 -1.5707964
+ -1.       ], [1.        1.        1.        1.5707964 1.5707964 1.5707964 1.       ], (7,), float32)
+Initialized classifier: obs_dim=519, action_dim=7
+Using classifier for reward shaping
+Using cuda device
+env class: <class 'simpler_env.wrappers.residual_octo_wrapper.SimplerEnvGymWrapper'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'simpler_env.wrappers.residual_octo_wrapper.SimplerEnvGymWrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
+Is instance: True
+Fetching 8 files: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████| 8/8 [00:00<00:00, 33156.55it/s]
+Loaded 1 Octo model(s): octo-small with policy setup: widowx_bridge
+Language instruction: put eggplant into yellow basket
+
+==================================================
+Collecting initial rollouts with zero residual (Octo only)
+==================================================
+Collecting rollout 1/20
+/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.robot_uid to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.robot_uid` for environment variables or `env.get_wrapper_attr('robot_uid')` that will search the reminding wrappers.[0m
+  logger.warn(
+WARNING:root:'observations' is missing items compared to example_batch: {'proprio', 'timestep', 'pad_mask_dict/proprio', 'pad_mask_dict/image_wrist', 'pad_mask_dict/image_primary', 'pad_mask_dict/timestep', 'image_wrist'}
+WARNING:root:No pad_mask_dict found. Nothing will be masked.
+WARNING:root:Skipping observation tokenizer: obs_wrist
+WARNING:root:'observations' is missing items compared to example_batch: {'proprio', 'timestep', 'pad_mask_dict/proprio', 'pad_mask_dict/image_wrist', 'pad_mask_dict/image_primary', 'pad_mask_dict/timestep', 'image_wrist'}
+WARNING:root:No pad_mask_dict found. Nothing will be masked.
+WARNING:root:Skipping observation tokenizer: obs_wrist
+Rollout 1 success rate: [ True]
+Collecting rollout 2/20
+Rollout 2 success rate: [ True]
+Collecting rollout 3/20
+Rollout 3 success rate: [False]
+Collecting rollout 4/20
+Rollout 4 success rate: [False]
+Collecting rollout 5/20
+Rollout 5 success rate: [ True]
+Collecting rollout 6/20
+Rollout 6 success rate: [False]
+Collecting rollout 7/20
+Rollout 7 success rate: [ True]
+Collecting rollout 8/20
+Rollout 8 success rate: [False]
+Collecting rollout 9/20
+Rollout 9 success rate: [ True]
+Collecting rollout 10/20
+Rollout 10 success rate: [False]
+Collecting rollout 11/20
+Rollout 11 success rate: [False]
+Collecting rollout 12/20
+Rollout 12 success rate: [False]
+Collecting rollout 13/20
+Rollout 13 success rate: [False]
+Collecting rollout 14/20
+Rollout 14 success rate: [ True]
+Collecting rollout 15/20
+Rollout 15 success rate: [False]
+Collecting rollout 16/20
+Rollout 16 success rate: [False]
+Collecting rollout 17/20
+Rollout 17 success rate: [ True]
+Collecting rollout 18/20
+Rollout 18 success rate: [ True]
+Collecting rollout 19/20
+Rollout 19 success rate: [ True]
+Collecting rollout 20/20
+Rollout 20 success rate: [ True]
+Rollout success rate: 50.00%
+
+==================================================
+Populating label buffer and training classifier on initial rollouts
+==================================================
+Label buffer size: 1623 (success: 423, failed: 1200)
+Training classifier...
+Classifier step 0: loss = 0.6939
+Classifier step 1: loss = 0.6933
+Classifier step 2: loss = 0.6913
+Classifier step 3: loss = 0.6917
+Classifier step 4: loss = 0.6932
+Classifier step 5: loss = 0.6905
+Classifier step 6: loss = 0.6898
+Classifier step 7: loss = 0.6909
+Classifier step 8: loss = 0.6910
+Classifier step 9: loss = 0.6925
+Classifier training complete
+
+==================================================
+Starting training
+==================================================
+Logging to ./logs/sac_simpler_env/SAC_2
+[EPISODE END] Step 119, Length: 120, Success: False
+Step 120: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 163, Length: 44, Success: True
+Step 240: Mean reward: -0.99, Mean length: 44.0, Success rate: 100.00%
+[EPISODE END] Step 283, Length: 120, Success: False
+Step 360: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 403, Length: 120, Success: False
+-------------------------------------
+| time/                  |          |
+|    episodes            | 4        |
+|    fps                 | 1        |
+|    time_elapsed        | 333      |
+|    total_timesteps     | 404      |
+| train/                 |          |
+|    actor_loss          | -32.1    |
+|    classifier_loss     | 0.341    |
+|    critic_loss         | 24.1     |
+|    ent_coef            | 0.302    |
+|    ent_coef_loss       | -5.51    |
+|    learning_rate       | 0.0003   |
+|    max_shaped_rewards  | 4.52     |
+|    mean_shaped_rewards | -1.3     |
+|    min_shaped_rewards  | -5.51    |
+|    n_updates           | 4020     |
+-------------------------------------
+Step 480: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 523, Length: 120, Success: False
+[EPISODE END] Step 573, Length: 50, Success: True
+Step 600: Mean reward: -0.99, Mean length: 85.0, Success rate: 50.00%
+[EPISODE END] Step 605, Length: 32, Success: True

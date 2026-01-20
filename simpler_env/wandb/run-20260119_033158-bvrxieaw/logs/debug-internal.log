@@ -1,0 +1,16 @@
+{"time":"2026-01-19T03:31:58.255628135Z","level":"INFO","msg":"stream: starting","core version":"0.19.11","symlink path":"/home/raymond112514/SimplerEnv/simpler_env/wandb/run-20260119_033158-bvrxieaw/logs/debug-core.log"}
+{"time":"2026-01-19T03:31:58.564639157Z","level":"INFO","msg":"created new stream","id":"bvrxieaw"}
+{"time":"2026-01-19T03:31:58.564722054Z","level":"INFO","msg":"stream: started","id":"bvrxieaw"}
+{"time":"2026-01-19T03:31:58.564746881Z","level":"INFO","msg":"writer: Do: started","stream_id":"bvrxieaw"}
+{"time":"2026-01-19T03:31:58.564759715Z","level":"INFO","msg":"sender: started","stream_id":"bvrxieaw"}
+{"time":"2026-01-19T03:31:58.564847331Z","level":"INFO","msg":"handler: started","stream_id":"bvrxieaw"}
+{"time":"2026-01-19T03:31:58.799501256Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-01-19T03:31:58.800607217Z","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2026-01-19T03:49:39.522494671Z","level":"INFO","msg":"stream: closing","id":"bvrxieaw"}
+{"time":"2026-01-19T03:49:39.522593097Z","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-01-19T03:49:39.522644705Z","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-01-19T03:49:39.9988798Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-19T03:49:40.201736942Z","level":"INFO","msg":"handler: closed","stream_id":"bvrxieaw"}
+{"time":"2026-01-19T03:49:40.20178397Z","level":"INFO","msg":"sender: closed","stream_id":"bvrxieaw"}
+{"time":"2026-01-19T03:49:40.201765135Z","level":"INFO","msg":"writer: Close: closed","stream_id":"bvrxieaw"}
+{"time":"2026-01-19T03:49:40.202362354Z","level":"INFO","msg":"stream: closed","id":"bvrxieaw"}

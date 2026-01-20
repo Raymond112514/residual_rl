@@ -1,0 +1,16 @@
+{"time":"2026-01-18T14:24:22.722093349Z","level":"INFO","msg":"stream: starting","core version":"0.19.11","symlink path":"/home/raymond112514/SimplerEnv/simpler_env/wandb/run-20260118_142422-69volxno/logs/debug-core.log"}
+{"time":"2026-01-18T14:24:23.026858371Z","level":"INFO","msg":"created new stream","id":"69volxno"}
+{"time":"2026-01-18T14:24:23.026966295Z","level":"INFO","msg":"stream: started","id":"69volxno"}
+{"time":"2026-01-18T14:24:23.027013634Z","level":"INFO","msg":"handler: started","stream_id":"69volxno"}
+{"time":"2026-01-18T14:24:23.027024165Z","level":"INFO","msg":"sender: started","stream_id":"69volxno"}
+{"time":"2026-01-18T14:24:23.027032741Z","level":"INFO","msg":"writer: Do: started","stream_id":"69volxno"}
+{"time":"2026-01-18T14:24:23.258287614Z","level":"INFO","msg":"Starting system monitor"}
+{"time":"2026-01-18T14:24:23.259707669Z","level":"ERROR","msg":"git repo not found","error":"repository does not exist"}
+{"time":"2026-01-19T03:32:29.666171994Z","level":"INFO","msg":"stream: closing","id":"69volxno"}
+{"time":"2026-01-19T03:32:29.666255672Z","level":"INFO","msg":"Stopping system monitor"}
+{"time":"2026-01-19T03:32:29.666403502Z","level":"INFO","msg":"Stopped system monitor"}
+{"time":"2026-01-19T03:32:30.134675047Z","level":"INFO","msg":"fileTransfer: Close: file transfer manager closed"}
+{"time":"2026-01-19T03:32:30.427980022Z","level":"INFO","msg":"handler: closed","stream_id":"69volxno"}
+{"time":"2026-01-19T03:32:30.428071765Z","level":"INFO","msg":"sender: closed","stream_id":"69volxno"}
+{"time":"2026-01-19T03:32:30.428088677Z","level":"INFO","msg":"writer: Close: closed","stream_id":"69volxno"}
+{"time":"2026-01-19T03:32:30.428897987Z","level":"INFO","msg":"stream: closed","id":"69volxno"}

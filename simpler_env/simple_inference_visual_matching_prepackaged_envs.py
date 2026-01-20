@@ -80,6 +80,8 @@ else:
 
 # run inference
 success_arr = []
+all_episodes_images = []  # Store all images from all episodes
+
 for ep_id in range(args.n_trajs):
     obs, reset_info = env.reset()
     instruction = env.get_language_instruction()
@@ -87,7 +89,6 @@ for ep_id in range(args.n_trajs):
     is_final_subtask = env.is_final_subtask() 
 
     model.reset(instruction)
-    print(instruction)
 
     image = get_image_from_maniskill2_obs_dict(env, obs)  # np.ndarray of shape (H, W, 3), uint8
     images = [image]
@@ -106,12 +107,10 @@ for ep_id in range(args.n_trajs):
         obs, reward, success, truncated, info = env.step(
             np.concatenate([action["world_vector"], action["rot_axangle"], action["gripper"]]),
         )
-        print(timestep, info)
         new_instruction = env.get_language_instruction()
         if new_instruction != instruction:
             # update instruction for long horizon tasks
             instruction = new_instruction
-            print(instruction)
         is_final_subtask = env.is_final_subtask() 
         # update image observation
         image = get_image_from_maniskill2_obs_dict(env, obs)
@@ -120,8 +119,23 @@ for ep_id in range(args.n_trajs):
 
     episode_stats = info.get("episode_stats", {})
     success_arr.append(success)
-    print(f"Episode {ep_id} success: {success}")
-    media.write_video(f"{logging_dir}/episode_{ep_id}_success_{success}.mp4", images, fps=5)
+    print(f"Episode {ep_id} success: {success}, timestep: {timestep}")
+    
+    # Add episode images to the combined list
+    all_episodes_images.extend(images)
+    
+    # Add separator frames between episodes (black frames with text overlay would be ideal, but simple black frames work)
+    if ep_id < args.n_trajs - 1:  # Don't add separator after last episode
+        # Add a few black frames as separator (using the same shape as images)
+        separator_frames = 10  # Number of separator frames
+        black_frame = np.zeros_like(image)
+        all_episodes_images.extend([black_frame] * separator_frames)
+
+# Save all episodes as a single video
+if len(all_episodes_images) > 0:
+    output_path = os.path.join(logging_dir, "eval_results.mp4")
+    media.write_video(output_path, all_episodes_images, fps=10)
+    print(f"Saved combined evaluation video to: {output_path}")
 
 print(
     "**Overall Success**",

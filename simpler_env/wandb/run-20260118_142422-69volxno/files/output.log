@@ -1,0 +1,3522 @@
+/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.get_language_instruction to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.get_language_instruction` for environment variables or `env.get_wrapper_attr('get_language_instruction')` that will search the reminding wrappers.[0m
+  logger.warn(
+env class: <class 'simpler_env.wrappers.residual_octo_wrapper.SimplerEnvGymWrapper'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'simpler_env.wrappers.residual_octo_wrapper.SimplerEnvGymWrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
+Is instance: True
+Fetching 8 files: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████| 8/8 [00:00<00:00, 34771.43it/s]
+WARNING:jax._src.xla_bridge:CUDA backend failed to initialize: Found cuDNN version 0, but JAX was built against version 8600, which is newer. The copy of cuDNN that is installed must be at least as new as the version against which JAX was built. (Set TF_CPP_MIN_LOG_LEVEL=0 and rerun for more info.)
+TensorFlow and JAX classes are deprecated and will be removed in Transformers v5. We recommend migrating to PyTorch classes or pinning your version of Transformers.
+/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.get_language_instruction to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.get_language_instruction` for environment variables or `env.get_wrapper_attr('get_language_instruction')` that will search the reminding wrappers.[0m
+  logger.warn(
+/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/torchvision/models/_utils.py:208: UserWarning: The parameter 'pretrained' is deprecated since 0.13 and may be removed in the future, please use 'weights' instead.
+  warnings.warn(
+/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/torchvision/models/_utils.py:223: UserWarning: Arguments other than a weight enum or `None` for 'weights' are deprecated since 0.13 and may be removed in the future. The current behavior is equivalent to passing `weights=ResNet18_Weights.IMAGENET1K_V1`. You can also use `weights=ResNet18_Weights.DEFAULT` to get the most up-to-date weights.
+  warnings.warn(msg)
+Loaded 1 Octo model(s): octo-small with policy setup: widowx_bridge
+Language instruction: put eggplant into yellow basket
+Environment created: widowx_put_eggplant_in_basket
+Observation space: Box(-inf, inf, (519,), float32)
+Action space: Box([-1.        -1.        -1.        -1.5707964 -1.5707964 -1.5707964
+ -1.       ], [1.        1.        1.        1.5707964 1.5707964 1.5707964 1.       ], (7,), float32)
+Using cuda device
+env class: <class 'simpler_env.wrappers.residual_octo_wrapper.SimplerEnvGymWrapper'>
+gymnasium.Env class: <class 'gymnasium.core.Env'>
+MRO: (<class 'simpler_env.wrappers.residual_octo_wrapper.SimplerEnvGymWrapper'>, <class 'gymnasium.core.Env'>, <class 'typing.Generic'>, <class 'object'>)
+Is instance: True
+Fetching 8 files: 100%|█████████████████████████████████████████████████████████████████████████████████████████████████████████████| 8/8 [00:00<00:00, 33026.02it/s]
+Loaded 1 Octo model(s): octo-small with policy setup: widowx_bridge
+Language instruction: put eggplant into yellow basket
+
+==================================================
+Collecting initial rollouts with zero residual (Octo only)
+==================================================
+Collecting rollout 1/20
+/home/raymond112514/miniconda3/envs/simpler_env/lib/python3.10/site-packages/gymnasium/core.py:311: UserWarning: [33mWARN: env.robot_uid to get variables from other wrappers is deprecated and will be removed in v1.0, to get this variable you can do `env.unwrapped.robot_uid` for environment variables or `env.get_wrapper_attr('robot_uid')` that will search the reminding wrappers.[0m
+  logger.warn(
+WARNING:root:'observations' is missing items compared to example_batch: {'image_wrist', 'pad_mask_dict/timestep', 'pad_mask_dict/image_primary', 'timestep', 'proprio', 'pad_mask_dict/image_wrist', 'pad_mask_dict/proprio'}
+WARNING:root:No pad_mask_dict found. Nothing will be masked.
+WARNING:root:Skipping observation tokenizer: obs_wrist
+WARNING:root:'observations' is missing items compared to example_batch: {'image_wrist', 'pad_mask_dict/timestep', 'pad_mask_dict/image_primary', 'timestep', 'proprio', 'pad_mask_dict/image_wrist', 'pad_mask_dict/proprio'}
+WARNING:root:No pad_mask_dict found. Nothing will be masked.
+WARNING:root:Skipping observation tokenizer: obs_wrist
+Rollout 1 success rate: [False]
+Collecting rollout 2/20
+Rollout 2 success rate: [False]
+Collecting rollout 3/20
+Rollout 3 success rate: [False]
+Collecting rollout 4/20
+Rollout 4 success rate: [False]
+Collecting rollout 5/20
+Rollout 5 success rate: [False]
+Collecting rollout 6/20
+Rollout 6 success rate: [ True]
+Collecting rollout 7/20
+Rollout 7 success rate: [ True]
+Collecting rollout 8/20
+Rollout 8 success rate: [ True]
+Collecting rollout 9/20
+Rollout 9 success rate: [ True]
+Collecting rollout 10/20
+Rollout 10 success rate: [False]
+Collecting rollout 11/20
+Rollout 11 success rate: [False]
+Collecting rollout 12/20
+Rollout 12 success rate: [False]
+Collecting rollout 13/20
+Rollout 13 success rate: [False]
+Collecting rollout 14/20
+Rollout 14 success rate: [False]
+Collecting rollout 15/20
+Rollout 15 success rate: [ True]
+Collecting rollout 16/20
+Rollout 16 success rate: [False]
+Collecting rollout 17/20
+Rollout 17 success rate: [ True]
+Collecting rollout 18/20
+Rollout 18 success rate: [ True]
+Collecting rollout 19/20
+Rollout 19 success rate: [False]
+Collecting rollout 20/20
+Rollout 20 success rate: [ True]
+Rollout success rate: 40.00%
+
+==================================================
+Starting training
+==================================================
+Logging to ./logs/sac_simpler_env/SAC_4
+[EPISODE END] Step 119, Length: 120, Success: False
+Step 120: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 239, Length: 120, Success: False
+Step 240: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 359, Length: 120, Success: False
+Step 360: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 479, Length: 120, Success: False
+Step 480: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+---------------------------------
+| time/              |          |
+|    episodes        | 4        |
+|    fps             | 1        |
+|    time_elapsed    | 433      |
+|    total_timesteps | 480      |
+| train/             |          |
+|    actor_loss      | -35      |
+|    critic_loss     | 0.186    |
+|    ent_coef        | 0.241    |
+|    ent_coef_loss   | -6.55    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 4780     |
+---------------------------------
+[EPISODE END] Step 599, Length: 120, Success: False
+Step 600: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 719, Length: 120, Success: False
+Step 720: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 818, Length: 99, Success: True
+Step 840: Mean reward: -0.99, Mean length: 99.0, Success rate: 100.00%
+[EPISODE END] Step 938, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 8        |
+|    fps             | 1        |
+|    time_elapsed    | 848      |
+|    total_timesteps | 939      |
+| train/             |          |
+|    actor_loss      | -19      |
+|    critic_loss     | 0.015    |
+|    ent_coef        | 0.0612   |
+|    ent_coef_loss   | -12.5    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 9380     |
+---------------------------------
+Step 960: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+Evaluating episode 1/20
+WARNING:root:'observations' is missing items compared to example_batch: {'image_wrist', 'pad_mask_dict/timestep', 'pad_mask_dict/image_primary', 'timestep', 'proprio', 'pad_mask_dict/image_wrist', 'pad_mask_dict/proprio'}
+WARNING:root:No pad_mask_dict found. Nothing will be masked.
+WARNING:root:Skipping observation tokenizer: obs_wrist
+WARNING:root:'observations' is missing items compared to example_batch: {'image_wrist', 'pad_mask_dict/timestep', 'pad_mask_dict/image_primary', 'timestep', 'proprio', 'pad_mask_dict/image_wrist', 'pad_mask_dict/proprio'}
+WARNING:root:No pad_mask_dict found. Nothing will be masked.
+WARNING:root:Skipping observation tokenizer: obs_wrist
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 1000: Success rate: 5.00%
+
+[EPISODE END] Step 1058, Length: 120, Success: False
+Step 1080: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 1178, Length: 120, Success: False
+Step 1200: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 1298, Length: 120, Success: False
+Step 1320: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 1418, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 12       |
+|    fps             | 0        |
+|    time_elapsed    | 2819     |
+|    total_timesteps | 1419     |
+| train/             |          |
+|    actor_loss      | 3.88     |
+|    critic_loss     | 0.0051   |
+|    ent_coef        | 0.0146   |
+|    ent_coef_loss   | -17.9    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 14180    |
+---------------------------------
+Step 1440: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 1487, Length: 69, Success: True
+Step 1560: Mean reward: -0.99, Mean length: 69.0, Success rate: 100.00%
+[EPISODE END] Step 1607, Length: 120, Success: False
+Step 1680: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 1727, Length: 120, Success: False
+Step 1800: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 1847, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 16       |
+|    fps             | 0        |
+|    time_elapsed    | 3193     |
+|    total_timesteps | 1848     |
+| train/             |          |
+|    actor_loss      | 17.2     |
+|    critic_loss     | 0.294    |
+|    ent_coef        | 0.0218   |
+|    ent_coef_loss   | 26.2     |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 18460    |
+---------------------------------
+Step 1920: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 1967, Length: 120, Success: False
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 2000: Success rate: 20.00%
+
+[EPISODE END] Step 2008, Length: 41, Success: True
+Step 2040: Mean reward: -0.99, Mean length: 80.5, Success rate: 50.00%
+[EPISODE END] Step 2128, Length: 120, Success: False
+[EPISODE END] Step 2155, Length: 27, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 20       |
+|    fps             | 0        |
+|    time_elapsed    | 4761     |
+|    total_timesteps | 2156     |
+| train/             |          |
+|    actor_loss      | 17.9     |
+|    critic_loss     | 0.172    |
+|    ent_coef        | 0.0497   |
+|    ent_coef_loss   | 7.8      |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 21540    |
+---------------------------------
+Step 2160: Mean reward: -0.99, Mean length: 73.5, Success rate: 50.00%
+[EPISODE END] Step 2190, Length: 35, Success: True
+[EPISODE END] Step 2220, Length: 30, Success: True
+Step 2280: Mean reward: -0.98, Mean length: 32.5, Success rate: 100.00%
+[EPISODE END] Step 2340, Length: 120, Success: False
+Step 2400: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 2460, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 24       |
+|    fps             | 0        |
+|    time_elapsed    | 5028     |
+|    total_timesteps | 2461     |
+| train/             |          |
+|    actor_loss      | 18.2     |
+|    critic_loss     | 0.181    |
+|    ent_coef        | 0.0841   |
+|    ent_coef_loss   | 1.04     |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 24600    |
+---------------------------------
+Step 2520: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 2580, Length: 120, Success: False
+Step 2640: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 2700, Length: 120, Success: False
+[EPISODE END] Step 2728, Length: 28, Success: True
+Step 2760: Mean reward: -0.99, Mean length: 74.0, Success rate: 50.00%
+[EPISODE END] Step 2805, Length: 77, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 28       |
+|    fps             | 0        |
+|    time_elapsed    | 5328     |
+|    total_timesteps | 2806     |
+| train/             |          |
+|    actor_loss      | 18.4     |
+|    critic_loss     | 0.182    |
+|    ent_coef        | 0.0897   |
+|    ent_coef_loss   | 0.15     |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 28040    |
+---------------------------------
+Step 2880: Mean reward: -0.99, Mean length: 77.0, Success rate: 100.00%
+[EPISODE END] Step 2925, Length: 120, Success: False
+[EPISODE END] Step 2947, Length: 22, Success: True
+Step 3000: Mean reward: -0.99, Mean length: 71.0, Success rate: 50.00%
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 3000: Success rate: 25.00%
+
+[EPISODE END] Step 3067, Length: 120, Success: False
+Step 3120: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 3187, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 32       |
+|    fps             | 0        |
+|    time_elapsed    | 6932     |
+|    total_timesteps | 3188     |
+| train/             |          |
+|    actor_loss      | 19       |
+|    critic_loss     | 0.14     |
+|    ent_coef        | 0.0863   |
+|    ent_coef_loss   | -0.261   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 31860    |
+---------------------------------
+Step 3240: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 3307, Length: 120, Success: False
+Step 3360: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 3427, Length: 120, Success: False
+Step 3480: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 3547, Length: 120, Success: False
+[EPISODE END] Step 3571, Length: 24, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 36       |
+|    fps             | 0        |
+|    time_elapsed    | 7275     |
+|    total_timesteps | 3572     |
+| train/             |          |
+|    actor_loss      | 20.1     |
+|    critic_loss     | 0.146    |
+|    ent_coef        | 0.0828   |
+|    ent_coef_loss   | -0.05    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 35700    |
+---------------------------------
+Step 3600: Mean reward: -0.99, Mean length: 72.0, Success rate: 50.00%
+[EPISODE END] Step 3691, Length: 120, Success: False
+Step 3720: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 3725, Length: 34, Success: True
+[EPISODE END] Step 3753, Length: 28, Success: True
+Step 3840: Mean reward: -0.98, Mean length: 31.0, Success rate: 100.00%
+[EPISODE END] Step 3873, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 40       |
+|    fps             | 0        |
+|    time_elapsed    | 7547     |
+|    total_timesteps | 3874     |
+| train/             |          |
+|    actor_loss      | 20.7     |
+|    critic_loss     | 0.107    |
+|    ent_coef        | 0.0855   |
+|    ent_coef_loss   | -0.311   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 38720    |
+---------------------------------
+Step 3960: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 3993, Length: 120, Success: False
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 4000: Success rate: 45.00%
+
+[EPISODE END] Step 4019, Length: 26, Success: True
+[EPISODE END] Step 4078, Length: 59, Success: True
+Step 4080: Mean reward: -0.98, Mean length: 68.3, Success rate: 66.67%
+[EPISODE END] Step 4198, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 44       |
+|    fps             | 0        |
+|    time_elapsed    | 8892     |
+|    total_timesteps | 4199     |
+| train/             |          |
+|    actor_loss      | 21.4     |
+|    critic_loss     | 0.13     |
+|    ent_coef        | 0.084    |
+|    ent_coef_loss   | 0.0877   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 41980    |
+---------------------------------
+Step 4200: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 4229, Length: 31, Success: True
+[EPISODE END] Step 4260, Length: 31, Success: True
+[EPISODE END] Step 4285, Length: 25, Success: True
+[EPISODE END] Step 4307, Length: 22, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 48       |
+|    fps             | 0        |
+|    time_elapsed    | 8986     |
+|    total_timesteps | 4308     |
+| train/             |          |
+|    actor_loss      | 21.3     |
+|    critic_loss     | 0.13     |
+|    ent_coef        | 0.0849   |
+|    ent_coef_loss   | 0.0518   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 43060    |
+---------------------------------
+Step 4320: Mean reward: -0.97, Mean length: 27.2, Success rate: 100.00%
+[EPISODE END] Step 4427, Length: 120, Success: False
+Step 4440: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 4454, Length: 27, Success: True
+[EPISODE END] Step 4484, Length: 30, Success: True
+Step 4560: Mean reward: -0.98, Mean length: 28.5, Success rate: 100.00%
+[EPISODE END] Step 4604, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 52       |
+|    fps             | 0        |
+|    time_elapsed    | 9240     |
+|    total_timesteps | 4605     |
+| train/             |          |
+|    actor_loss      | 21       |
+|    critic_loss     | 0.147    |
+|    ent_coef        | 0.0899   |
+|    ent_coef_loss   | -0.1     |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 46040    |
+---------------------------------
+[EPISODE END] Step 4661, Length: 57, Success: True
+Step 4680: Mean reward: -0.99, Mean length: 88.5, Success rate: 50.00%
+[EPISODE END] Step 4685, Length: 24, Success: True
+[EPISODE END] Step 4715, Length: 30, Success: True
+[EPISODE END] Step 4742, Length: 27, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 56       |
+|    fps             | 0        |
+|    time_elapsed    | 9358     |
+|    total_timesteps | 4743     |
+| train/             |          |
+|    actor_loss      | 21       |
+|    critic_loss     | 0.133    |
+|    ent_coef        | 0.0876   |
+|    ent_coef_loss   | -0.358   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 47420    |
+---------------------------------
+Step 4800: Mean reward: -0.98, Mean length: 27.0, Success rate: 100.00%
+[EPISODE END] Step 4862, Length: 120, Success: False
+[EPISODE END] Step 4911, Length: 49, Success: True
+Step 4920: Mean reward: -0.99, Mean length: 84.5, Success rate: 50.00%
+[EPISODE END] Step 4940, Length: 29, Success: True
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 5000: Success rate: 55.00%
+
+Step 5040: Mean reward: -0.99, Mean length: 29.0, Success rate: 100.00%
+[EPISODE END] Step 5060, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 60       |
+|    fps             | 0        |
+|    time_elapsed    | 10519    |
+|    total_timesteps | 5061     |
+| train/             |          |
+|    actor_loss      | 20.9     |
+|    critic_loss     | 0.115    |
+|    ent_coef        | 0.0846   |
+|    ent_coef_loss   | 0.138    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 50600    |
+---------------------------------
+Step 5160: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 5180, Length: 120, Success: False
+Step 5280: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 5300, Length: 120, Success: False
+Step 5400: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 5420, Length: 120, Success: False
+Step 5520: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 5527, Length: 107, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 64       |
+|    fps             | 0        |
+|    time_elapsed    | 10914    |
+|    total_timesteps | 5528     |
+| train/             |          |
+|    actor_loss      | 20.4     |
+|    critic_loss     | 0.162    |
+|    ent_coef        | 0.0868   |
+|    ent_coef_loss   | -0.119   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 55260    |
+---------------------------------
+Step 5640: Mean reward: -0.99, Mean length: 107.0, Success rate: 100.00%
+[EPISODE END] Step 5647, Length: 120, Success: False
+Step 5760: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 5767, Length: 120, Success: False
+[EPISODE END] Step 5799, Length: 32, Success: True
+Step 5880: Mean reward: -0.99, Mean length: 76.0, Success rate: 50.00%
+[EPISODE END] Step 5919, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 68       |
+|    fps             | 0        |
+|    time_elapsed    | 11252    |
+|    total_timesteps | 5920     |
+| train/             |          |
+|    actor_loss      | 19.9     |
+|    critic_loss     | 0.215    |
+|    ent_coef        | 0.0831   |
+|    ent_coef_loss   | -0.241   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 59180    |
+---------------------------------
+Step 6000: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 6000: Success rate: 65.00%
+
+[EPISODE END] Step 6039, Length: 120, Success: False
+[EPISODE END] Step 6060, Length: 21, Success: True
+Step 6120: Mean reward: -0.99, Mean length: 70.5, Success rate: 50.00%
+[EPISODE END] Step 6180, Length: 120, Success: False
+[EPISODE END] Step 6203, Length: 23, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 72       |
+|    fps             | 0        |
+|    time_elapsed    | 12210    |
+|    total_timesteps | 6204     |
+| train/             |          |
+|    actor_loss      | 20.4     |
+|    critic_loss     | 0.116    |
+|    ent_coef        | 0.0802   |
+|    ent_coef_loss   | -0.00884 |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 62020    |
+---------------------------------
+Step 6240: Mean reward: -0.99, Mean length: 71.5, Success rate: 50.00%
+[EPISODE END] Step 6323, Length: 120, Success: False
+[EPISODE END] Step 6346, Length: 23, Success: True
+Step 6360: Mean reward: -0.99, Mean length: 71.5, Success rate: 50.00%
+[EPISODE END] Step 6391, Length: 45, Success: True
+[EPISODE END] Step 6462, Length: 71, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 76       |
+|    fps             | 0        |
+|    time_elapsed    | 12425    |
+|    total_timesteps | 6463     |
+| train/             |          |
+|    actor_loss      | 20.4     |
+|    critic_loss     | 0.233    |
+|    ent_coef        | 0.0826   |
+|    ent_coef_loss   | 0.143    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 64620    |
+---------------------------------
+Step 6480: Mean reward: -0.98, Mean length: 58.0, Success rate: 100.00%
+[EPISODE END] Step 6486, Length: 24, Success: True
+[EPISODE END] Step 6519, Length: 33, Success: True
+Step 6600: Mean reward: -0.98, Mean length: 28.5, Success rate: 100.00%
+[EPISODE END] Step 6639, Length: 120, Success: False
+Step 6720: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 6759, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 80       |
+|    fps             | 0        |
+|    time_elapsed    | 12668    |
+|    total_timesteps | 6760     |
+| train/             |          |
+|    actor_loss      | 20.5     |
+|    critic_loss     | 0.14     |
+|    ent_coef        | 0.0856   |
+|    ent_coef_loss   | -0.149   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 67580    |
+---------------------------------
+[EPISODE END] Step 6789, Length: 30, Success: True
+Step 6840: Mean reward: -0.99, Mean length: 75.0, Success rate: 50.00%
+[EPISODE END] Step 6909, Length: 120, Success: False
+Step 6960: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 7000: Success rate: 40.00%
+
+[EPISODE END] Step 7029, Length: 120, Success: False
+[EPISODE END] Step 7059, Length: 30, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 84       |
+|    fps             | 0        |
+|    time_elapsed    | 13944    |
+|    total_timesteps | 7060     |
+| train/             |          |
+|    actor_loss      | 20.8     |
+|    critic_loss     | 0.115    |
+|    ent_coef        | 0.084    |
+|    ent_coef_loss   | 0.1      |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 70580    |
+---------------------------------
+Step 7080: Mean reward: -0.99, Mean length: 75.0, Success rate: 50.00%
+[EPISODE END] Step 7089, Length: 30, Success: True
+[EPISODE END] Step 7123, Length: 34, Success: True
+[EPISODE END] Step 7190, Length: 67, Success: True
+Step 7200: Mean reward: -0.98, Mean length: 43.7, Success rate: 100.00%
+[EPISODE END] Step 7215, Length: 25, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 88       |
+|    fps             | 0        |
+|    time_elapsed    | 14073    |
+|    total_timesteps | 7216     |
+| train/             |          |
+|    actor_loss      | 20.8     |
+|    critic_loss     | 0.113    |
+|    ent_coef        | 0.0837   |
+|    ent_coef_loss   | 0.155    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 72140    |
+---------------------------------
+Step 7320: Mean reward: -0.99, Mean length: 25.0, Success rate: 100.00%
+[EPISODE END] Step 7335, Length: 120, Success: False
+[EPISODE END] Step 7360, Length: 25, Success: True
+[EPISODE END] Step 7394, Length: 34, Success: True
+[EPISODE END] Step 7426, Length: 32, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 92       |
+|    fps             | 0        |
+|    time_elapsed    | 14248    |
+|    total_timesteps | 7427     |
+| train/             |          |
+|    actor_loss      | 21.3     |
+|    critic_loss     | 0.126    |
+|    ent_coef        | 0.0867   |
+|    ent_coef_loss   | -0.178   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 74260    |
+---------------------------------
+Step 7440: Mean reward: -0.98, Mean length: 52.8, Success rate: 75.00%
+[EPISODE END] Step 7456, Length: 30, Success: True
+[EPISODE END] Step 7484, Length: 28, Success: True
+Step 7560: Mean reward: -0.98, Mean length: 29.0, Success rate: 100.00%
+[EPISODE END] Step 7604, Length: 120, Success: False
+[EPISODE END] Step 7627, Length: 23, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 96       |
+|    fps             | 0        |
+|    time_elapsed    | 14415    |
+|    total_timesteps | 7628     |
+| train/             |          |
+|    actor_loss      | 21.4     |
+|    critic_loss     | 0.138    |
+|    ent_coef        | 0.0874   |
+|    ent_coef_loss   | -0.0703  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 76260    |
+---------------------------------
+Step 7680: Mean reward: -0.99, Mean length: 71.5, Success rate: 50.00%
+[EPISODE END] Step 7747, Length: 120, Success: False
+[EPISODE END] Step 7774, Length: 27, Success: True
+Step 7800: Mean reward: -0.99, Mean length: 73.5, Success rate: 50.00%
+[EPISODE END] Step 7894, Length: 120, Success: False
+Step 7920: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 8000: Success rate: 75.00%
+
+[EPISODE END] Step 8014, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 100      |
+|    fps             | 0        |
+|    time_elapsed    | 15397    |
+|    total_timesteps | 8015     |
+| train/             |          |
+|    actor_loss      | 21.7     |
+|    critic_loss     | 0.129    |
+|    ent_coef        | 0.0858   |
+|    ent_coef_loss   | -0.104   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 80140    |
+---------------------------------
+[EPISODE END] Step 8038, Length: 24, Success: True
+Step 8040: Mean reward: -0.99, Mean length: 72.0, Success rate: 50.00%
+[EPISODE END] Step 8105, Length: 67, Success: True
+Step 8160: Mean reward: -0.99, Mean length: 67.0, Success rate: 100.00%
+[EPISODE END] Step 8225, Length: 120, Success: False
+[EPISODE END] Step 8249, Length: 24, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 104      |
+|    fps             | 0        |
+|    time_elapsed    | 15592    |
+|    total_timesteps | 8250     |
+| train/             |          |
+|    actor_loss      | 22.1     |
+|    critic_loss     | 0.139    |
+|    ent_coef        | 0.0863   |
+|    ent_coef_loss   | 0.0312   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 82480    |
+---------------------------------
+Step 8280: Mean reward: -0.99, Mean length: 72.0, Success rate: 50.00%
+[EPISODE END] Step 8303, Length: 54, Success: True
+Step 8400: Mean reward: -0.99, Mean length: 54.0, Success rate: 100.00%
+[EPISODE END] Step 8423, Length: 120, Success: False
+[EPISODE END] Step 8449, Length: 26, Success: True
+[EPISODE END] Step 8484, Length: 35, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 108      |
+|    fps             | 0        |
+|    time_elapsed    | 15792    |
+|    total_timesteps | 8485     |
+| train/             |          |
+|    actor_loss      | 22.2     |
+|    critic_loss     | 0.182    |
+|    ent_coef        | 0.0875   |
+|    ent_coef_loss   | -0.195   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 84840    |
+---------------------------------
+Step 8520: Mean reward: -0.98, Mean length: 60.3, Success rate: 66.67%
+[EPISODE END] Step 8604, Length: 120, Success: False
+Step 8640: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 8724, Length: 120, Success: False
+[EPISODE END] Step 8749, Length: 25, Success: True
+Step 8760: Mean reward: -0.99, Mean length: 72.5, Success rate: 50.00%
+[EPISODE END] Step 8869, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 112      |
+|    fps             | 0        |
+|    time_elapsed    | 16119    |
+|    total_timesteps | 8870     |
+| train/             |          |
+|    actor_loss      | 22.7     |
+|    critic_loss     | 0.111    |
+|    ent_coef        | 0.0883   |
+|    ent_coef_loss   | -0.186   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 88680    |
+---------------------------------
+Step 8880: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 8942, Length: 73, Success: True
+[EPISODE END] Step 8977, Length: 35, Success: True
+Step 9000: Mean reward: -0.98, Mean length: 54.0, Success rate: 100.00%
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 9000: Success rate: 75.00%
+
+[EPISODE END] Step 9005, Length: 28, Success: True
+[EPISODE END] Step 9041, Length: 36, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 116      |
+|    fps             | 0        |
+|    time_elapsed    | 16943    |
+|    total_timesteps | 9042     |
+| train/             |          |
+|    actor_loss      | 22.3     |
+|    critic_loss     | 0.125    |
+|    ent_coef        | 0.0905   |
+|    ent_coef_loss   | -0.0231  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 90400    |
+---------------------------------
+[EPISODE END] Step 9064, Length: 23, Success: True
+Step 9120: Mean reward: -0.98, Mean length: 29.0, Success rate: 100.00%
+[EPISODE END] Step 9184, Length: 120, Success: False
+[EPISODE END] Step 9213, Length: 29, Success: True
+[EPISODE END] Step 9239, Length: 26, Success: True
+Step 9240: Mean reward: -0.98, Mean length: 58.3, Success rate: 66.67%
+---------------------------------
+| time/              |          |
+|    episodes        | 120      |
+|    fps             | 0        |
+|    time_elapsed    | 17107    |
+|    total_timesteps | 9240     |
+| train/             |          |
+|    actor_loss      | 21.7     |
+|    critic_loss     | 0.136    |
+|    ent_coef        | 0.0893   |
+|    ent_coef_loss   | 0.0307   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 92380    |
+---------------------------------
+[EPISODE END] Step 9329, Length: 90, Success: True
+Step 9360: Mean reward: -0.99, Mean length: 90.0, Success rate: 100.00%
+[EPISODE END] Step 9384, Length: 55, Success: True
+Step 9480: Mean reward: -0.99, Mean length: 55.0, Success rate: 100.00%
+[EPISODE END] Step 9504, Length: 120, Success: False
+[EPISODE END] Step 9538, Length: 34, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 124      |
+|    fps             | 0        |
+|    time_elapsed    | 17355    |
+|    total_timesteps | 9539     |
+| train/             |          |
+|    actor_loss      | 22.3     |
+|    critic_loss     | 0.135    |
+|    ent_coef        | 0.0865   |
+|    ent_coef_loss   | 0.0195   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 95380    |
+---------------------------------
+[EPISODE END] Step 9562, Length: 24, Success: True
+[EPISODE END] Step 9588, Length: 26, Success: True
+Step 9600: Mean reward: -0.98, Mean length: 51.0, Success rate: 75.00%
+[EPISODE END] Step 9615, Length: 27, Success: True
+Step 9720: Mean reward: -0.99, Mean length: 27.0, Success rate: 100.00%
+[EPISODE END] Step 9735, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 128      |
+|    fps             | 0        |
+|    time_elapsed    | 17520    |
+|    total_timesteps | 9736     |
+| train/             |          |
+|    actor_loss      | 22.5     |
+|    critic_loss     | 0.125    |
+|    ent_coef        | 0.0871   |
+|    ent_coef_loss   | -0.0473  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 97340    |
+---------------------------------
+[EPISODE END] Step 9764, Length: 29, Success: True
+[EPISODE END] Step 9792, Length: 28, Success: True
+[EPISODE END] Step 9822, Length: 30, Success: True
+Step 9840: Mean reward: -0.98, Mean length: 51.8, Success rate: 75.00%
+[EPISODE END] Step 9852, Length: 30, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 132      |
+|    fps             | 0        |
+|    time_elapsed    | 17620    |
+|    total_timesteps | 9853     |
+| train/             |          |
+|    actor_loss      | 22.2     |
+|    critic_loss     | 0.113    |
+|    ent_coef        | 0.0873   |
+|    ent_coef_loss   | 0.00926  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 98520    |
+---------------------------------
+[EPISODE END] Step 9881, Length: 29, Success: True
+[EPISODE END] Step 9907, Length: 26, Success: True
+[EPISODE END] Step 9936, Length: 29, Success: True
+Step 9960: Mean reward: -0.97, Mean length: 28.5, Success rate: 100.00%
+[EPISODE END] Step 9960, Length: 24, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 136      |
+|    fps             | 0        |
+|    time_elapsed    | 17713    |
+|    total_timesteps | 9961     |
+| train/             |          |
+|    actor_loss      | 21.8     |
+|    critic_loss     | 0.114    |
+|    ent_coef        | 0.0859   |
+|    ent_coef_loss   | -0.0272  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 99600    |
+---------------------------------
+[EPISODE END] Step 9984, Length: 24, Success: True
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 10000: Success rate: 45.00%
+
+[EPISODE END] Step 10012, Length: 28, Success: True
+[EPISODE END] Step 10036, Length: 24, Success: True
+Step 10080: Mean reward: -0.97, Mean length: 25.0, Success rate: 100.00%
+[EPISODE END] Step 10095, Length: 59, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 140      |
+|    fps             | 0        |
+|    time_elapsed    | 18776    |
+|    total_timesteps | 10096    |
+| train/             |          |
+|    actor_loss      | 22       |
+|    critic_loss     | 0.14     |
+|    ent_coef        | 0.0876   |
+|    ent_coef_loss   | 0.116    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 100940   |
+---------------------------------
+[EPISODE END] Step 10123, Length: 28, Success: True
+Step 10200: Mean reward: -0.98, Mean length: 43.5, Success rate: 100.00%
+[EPISODE END] Step 10243, Length: 120, Success: False
+[EPISODE END] Step 10274, Length: 31, Success: True
+[EPISODE END] Step 10299, Length: 25, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 144      |
+|    fps             | 0        |
+|    time_elapsed    | 18947    |
+|    total_timesteps | 10300    |
+| train/             |          |
+|    actor_loss      | 21.6     |
+|    critic_loss     | 0.127    |
+|    ent_coef        | 0.0888   |
+|    ent_coef_loss   | -0.204   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 102980   |
+---------------------------------
+Step 10320: Mean reward: -0.98, Mean length: 58.7, Success rate: 66.67%
+[EPISODE END] Step 10323, Length: 24, Success: True
+[EPISODE END] Step 10346, Length: 23, Success: True
+[EPISODE END] Step 10373, Length: 27, Success: True
+Step 10440: Mean reward: -0.98, Mean length: 24.7, Success rate: 100.00%
+[EPISODE END] Step 10493, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 148      |
+|    fps             | 0        |
+|    time_elapsed    | 19109    |
+|    total_timesteps | 10494    |
+| train/             |          |
+|    actor_loss      | 21.3     |
+|    critic_loss     | 0.136    |
+|    ent_coef        | 0.0856   |
+|    ent_coef_loss   | 0.106    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 104920   |
+---------------------------------
+[EPISODE END] Step 10526, Length: 33, Success: True
+Step 10560: Mean reward: -0.99, Mean length: 76.5, Success rate: 50.00%
+[EPISODE END] Step 10580, Length: 54, Success: True
+[EPISODE END] Step 10609, Length: 29, Success: True
+[EPISODE END] Step 10636, Length: 27, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 152      |
+|    fps             | 0        |
+|    time_elapsed    | 19229    |
+|    total_timesteps | 10637    |
+| train/             |          |
+|    actor_loss      | 21.3     |
+|    critic_loss     | 0.123    |
+|    ent_coef        | 0.0865   |
+|    ent_coef_loss   | -0.0213  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 106360   |
+---------------------------------
+[EPISODE END] Step 10673, Length: 37, Success: True
+Step 10680: Mean reward: -0.97, Mean length: 36.8, Success rate: 100.00%
+[EPISODE END] Step 10699, Length: 26, Success: True
+[EPISODE END] Step 10723, Length: 24, Success: True
+[EPISODE END] Step 10750, Length: 27, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 156      |
+|    fps             | 0        |
+|    time_elapsed    | 19325    |
+|    total_timesteps | 10751    |
+| train/             |          |
+|    actor_loss      | 20.8     |
+|    critic_loss     | 0.0985   |
+|    ent_coef        | 0.0871   |
+|    ent_coef_loss   | -0.0293  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 107500   |
+---------------------------------
+[EPISODE END] Step 10776, Length: 26, Success: True
+Step 10800: Mean reward: -0.97, Mean length: 25.8, Success rate: 100.00%
+[EPISODE END] Step 10803, Length: 27, Success: True
+[EPISODE END] Step 10831, Length: 28, Success: True
+[EPISODE END] Step 10858, Length: 27, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 160      |
+|    fps             | 0        |
+|    time_elapsed    | 19418    |
+|    total_timesteps | 10859    |
+| train/             |          |
+|    actor_loss      | 20.9     |
+|    critic_loss     | 0.105    |
+|    ent_coef        | 0.0876   |
+|    ent_coef_loss   | 0.172    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 108580   |
+---------------------------------
+[EPISODE END] Step 10883, Length: 25, Success: True
+Step 10920: Mean reward: -0.97, Mean length: 26.8, Success rate: 100.00%
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 11000: Success rate: 75.00%
+
+[EPISODE END] Step 11003, Length: 120, Success: False
+[EPISODE END] Step 11029, Length: 26, Success: True
+Step 11040: Mean reward: -0.99, Mean length: 73.0, Success rate: 50.00%
+[EPISODE END] Step 11057, Length: 28, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 164      |
+|    fps             | 0        |
+|    time_elapsed    | 20219    |
+|    total_timesteps | 11058    |
+| train/             |          |
+|    actor_loss      | 20.8     |
+|    critic_loss     | 0.12     |
+|    ent_coef        | 0.0895   |
+|    ent_coef_loss   | 0.0869   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 110560   |
+---------------------------------
+[EPISODE END] Step 11086, Length: 29, Success: True
+[EPISODE END] Step 11106, Length: 20, Success: True
+[EPISODE END] Step 11133, Length: 27, Success: True
+[EPISODE END] Step 11157, Length: 24, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 168      |
+|    fps             | 0        |
+|    time_elapsed    | 20303    |
+|    total_timesteps | 11158    |
+| train/             |          |
+|    actor_loss      | 20.5     |
+|    critic_loss     | 0.109    |
+|    ent_coef        | 0.0897   |
+|    ent_coef_loss   | 0.0878   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 111560   |
+---------------------------------
+Step 11160: Mean reward: -0.96, Mean length: 25.6, Success rate: 100.00%
+[EPISODE END] Step 11180, Length: 23, Success: True
+[EPISODE END] Step 11206, Length: 26, Success: True
+Step 11280: Mean reward: -0.98, Mean length: 24.5, Success rate: 100.00%
+[EPISODE END] Step 11326, Length: 120, Success: False
+[EPISODE END] Step 11349, Length: 23, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 172      |
+|    fps             | 0        |
+|    time_elapsed    | 20462    |
+|    total_timesteps | 11350    |
+| train/             |          |
+|    actor_loss      | 20.3     |
+|    critic_loss     | 0.129    |
+|    ent_coef        | 0.0875   |
+|    ent_coef_loss   | -0.147   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 113480   |
+---------------------------------
+Step 11400: Mean reward: -0.99, Mean length: 71.5, Success rate: 50.00%
+[EPISODE END] Step 11469, Length: 120, Success: False
+Step 11520: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 11589, Length: 120, Success: False
+Step 11640: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 11709, Length: 120, Success: False
+[EPISODE END] Step 11735, Length: 26, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 176      |
+|    fps             | 0        |
+|    time_elapsed    | 20780    |
+|    total_timesteps | 11736    |
+| train/             |          |
+|    actor_loss      | 20.1     |
+|    critic_loss     | 0.111    |
+|    ent_coef        | 0.0872   |
+|    ent_coef_loss   | -0.121   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 117340   |
+---------------------------------
+Step 11760: Mean reward: -0.99, Mean length: 73.0, Success rate: 50.00%
+[EPISODE END] Step 11760, Length: 25, Success: True
+[EPISODE END] Step 11787, Length: 27, Success: True
+[EPISODE END] Step 11813, Length: 26, Success: True
+[EPISODE END] Step 11853, Length: 40, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 180      |
+|    fps             | 0        |
+|    time_elapsed    | 20881    |
+|    total_timesteps | 11854    |
+| train/             |          |
+|    actor_loss      | 20.3     |
+|    critic_loss     | 0.116    |
+|    ent_coef        | 0.0864   |
+|    ent_coef_loss   | 0.387    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 118520   |
+---------------------------------
+Step 11880: Mean reward: -0.97, Mean length: 29.5, Success rate: 100.00%
+[EPISODE END] Step 11881, Length: 28, Success: True
+[EPISODE END] Step 11908, Length: 27, Success: True
+[EPISODE END] Step 11936, Length: 28, Success: True
+Step 12000: Mean reward: -0.98, Mean length: 27.7, Success rate: 100.00%
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 12000: Success rate: 75.00%
+
+[EPISODE END] Step 12056, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 184      |
+|    fps             | 0        |
+|    time_elapsed    | 21778    |
+|    total_timesteps | 12057    |
+| train/             |          |
+|    actor_loss      | 20.3     |
+|    critic_loss     | 0.125    |
+|    ent_coef        | 0.0864   |
+|    ent_coef_loss   | 0.0472   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 120560   |
+---------------------------------
+[EPISODE END] Step 12080, Length: 24, Success: True
+Step 12120: Mean reward: -0.99, Mean length: 72.0, Success rate: 50.00%
+[EPISODE END] Step 12200, Length: 120, Success: False
+[EPISODE END] Step 12229, Length: 29, Success: True
+Step 12240: Mean reward: -0.99, Mean length: 74.5, Success rate: 50.00%
+[EPISODE END] Step 12254, Length: 25, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 188      |
+|    fps             | 0        |
+|    time_elapsed    | 21941    |
+|    total_timesteps | 12255    |
+| train/             |          |
+|    actor_loss      | 20.1     |
+|    critic_loss     | 0.127    |
+|    ent_coef        | 0.0875   |
+|    ent_coef_loss   | -0.0971  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 122540   |
+---------------------------------
+[EPISODE END] Step 12285, Length: 31, Success: True
+[EPISODE END] Step 12311, Length: 26, Success: True
+Step 12360: Mean reward: -0.98, Mean length: 27.3, Success rate: 100.00%
+[EPISODE END] Step 12431, Length: 120, Success: False
+[EPISODE END] Step 12465, Length: 34, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 192      |
+|    fps             | 0        |
+|    time_elapsed    | 22113    |
+|    total_timesteps | 12466    |
+| train/             |          |
+|    actor_loss      | 19.9     |
+|    critic_loss     | 0.115    |
+|    ent_coef        | 0.0869   |
+|    ent_coef_loss   | -0.161   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 124640   |
+---------------------------------
+Step 12480: Mean reward: -0.99, Mean length: 77.0, Success rate: 50.00%
+[EPISODE END] Step 12492, Length: 27, Success: True
+[EPISODE END] Step 12514, Length: 22, Success: True
+Step 12600: Mean reward: -0.98, Mean length: 24.5, Success rate: 100.00%
+[EPISODE END] Step 12634, Length: 120, Success: False
+[EPISODE END] Step 12666, Length: 32, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 196      |
+|    fps             | 0        |
+|    time_elapsed    | 22279    |
+|    total_timesteps | 12667    |
+| train/             |          |
+|    actor_loss      | 19.9     |
+|    critic_loss     | 0.105    |
+|    ent_coef        | 0.0855   |
+|    ent_coef_loss   | -0.0872  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 126660   |
+---------------------------------
+[EPISODE END] Step 12693, Length: 27, Success: True
+[EPISODE END] Step 12716, Length: 23, Success: True
+Step 12720: Mean reward: -0.98, Mean length: 50.5, Success rate: 75.00%
+[EPISODE END] Step 12836, Length: 120, Success: False
+Step 12840: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 12866, Length: 30, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 200      |
+|    fps             | 0        |
+|    time_elapsed    | 22443    |
+|    total_timesteps | 12867    |
+| train/             |          |
+|    actor_loss      | 19.9     |
+|    critic_loss     | 0.107    |
+|    ent_coef        | 0.0848   |
+|    ent_coef_loss   | -0.0822  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 128660   |
+---------------------------------
+[EPISODE END] Step 12895, Length: 29, Success: True
+[EPISODE END] Step 12925, Length: 30, Success: True
+Step 12960: Mean reward: -0.98, Mean length: 29.7, Success rate: 100.00%
+[EPISODE END] Step 12992, Length: 67, Success: True
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 13000: Success rate: 85.00%
+
+[EPISODE END] Step 13017, Length: 25, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 204      |
+|    fps             | 0        |
+|    time_elapsed    | 23166    |
+|    total_timesteps | 13018    |
+| train/             |          |
+|    actor_loss      | 20.2     |
+|    critic_loss     | 0.107    |
+|    ent_coef        | 0.0858   |
+|    ent_coef_loss   | -0.13    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 130160   |
+---------------------------------
+Step 13080: Mean reward: -0.98, Mean length: 46.0, Success rate: 100.00%
+[EPISODE END] Step 13137, Length: 120, Success: False
+Step 13200: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 13257, Length: 120, Success: False
+[EPISODE END] Step 13282, Length: 25, Success: True
+Step 13320: Mean reward: -0.99, Mean length: 72.5, Success rate: 50.00%
+[EPISODE END] Step 13332, Length: 50, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 208      |
+|    fps             | 0        |
+|    time_elapsed    | 23425    |
+|    total_timesteps | 13333    |
+| train/             |          |
+|    actor_loss      | 20.2     |
+|    critic_loss     | 0.118    |
+|    ent_coef        | 0.0876   |
+|    ent_coef_loss   | -0.132   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 133320   |
+---------------------------------
+Step 13440: Mean reward: -0.99, Mean length: 50.0, Success rate: 100.00%
+[EPISODE END] Step 13452, Length: 120, Success: False
+[EPISODE END] Step 13494, Length: 42, Success: True
+[EPISODE END] Step 13519, Length: 25, Success: True
+[EPISODE END] Step 13551, Length: 32, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 212      |
+|    fps             | 0        |
+|    time_elapsed    | 23607    |
+|    total_timesteps | 13552    |
+| train/             |          |
+|    actor_loss      | 20.3     |
+|    critic_loss     | 0.123    |
+|    ent_coef        | 0.0883   |
+|    ent_coef_loss   | 0.0919   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 135500   |
+---------------------------------
+Step 13560: Mean reward: -0.98, Mean length: 54.8, Success rate: 75.00%
+[EPISODE END] Step 13574, Length: 23, Success: True
+[EPISODE END] Step 13601, Length: 27, Success: True
+[EPISODE END] Step 13631, Length: 30, Success: True
+[EPISODE END] Step 13657, Length: 26, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 216      |
+|    fps             | 0        |
+|    time_elapsed    | 23696    |
+|    total_timesteps | 13658    |
+| train/             |          |
+|    actor_loss      | 20.5     |
+|    critic_loss     | 0.133    |
+|    ent_coef        | 0.0877   |
+|    ent_coef_loss   | 0.0158   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 136560   |
+---------------------------------
+Step 13680: Mean reward: -0.97, Mean length: 26.5, Success rate: 100.00%
+[EPISODE END] Step 13683, Length: 26, Success: True
+[EPISODE END] Step 13713, Length: 30, Success: True
+Step 13800: Mean reward: -0.98, Mean length: 28.0, Success rate: 100.00%
+[EPISODE END] Step 13833, Length: 120, Success: False
+Step 13920: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 13922, Length: 89, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 220      |
+|    fps             | 0        |
+|    time_elapsed    | 23916    |
+|    total_timesteps | 13923    |
+| train/             |          |
+|    actor_loss      | 20.2     |
+|    critic_loss     | 0.111    |
+|    ent_coef        | 0.0893   |
+|    ent_coef_loss   | 0.21     |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 139220   |
+---------------------------------
+[EPISODE END] Step 13952, Length: 30, Success: True
+[EPISODE END] Step 13975, Length: 23, Success: True
+[EPISODE END] Step 13999, Length: 24, Success: True
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 14000: Success rate: 60.00%
+
+[EPISODE END] Step 14029, Length: 30, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 224      |
+|    fps             | 0        |
+|    time_elapsed    | 24774    |
+|    total_timesteps | 14030    |
+| train/             |          |
+|    actor_loss      | 20.4     |
+|    critic_loss     | 0.099    |
+|    ent_coef        | 0.0888   |
+|    ent_coef_loss   | 0.0925   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 140280   |
+---------------------------------
+Step 14040: Mean reward: -0.96, Mean length: 39.2, Success rate: 100.00%
+[EPISODE END] Step 14106, Length: 77, Success: True
+[EPISODE END] Step 14128, Length: 22, Success: True
+Step 14160: Mean reward: -0.98, Mean length: 49.5, Success rate: 100.00%
+[EPISODE END] Step 14248, Length: 120, Success: False
+Step 14280: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 14368, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 228      |
+|    fps             | 0        |
+|    time_elapsed    | 25052    |
+|    total_timesteps | 14369    |
+| train/             |          |
+|    actor_loss      | 20.3     |
+|    critic_loss     | 0.126    |
+|    ent_coef        | 0.09     |
+|    ent_coef_loss   | -0.225   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 143680   |
+---------------------------------
+Step 14400: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 14488, Length: 120, Success: False
+Step 14520: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 14523, Length: 35, Success: True
+[EPISODE END] Step 14547, Length: 24, Success: True
+[EPISODE END] Step 14572, Length: 25, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 232      |
+|    fps             | 0        |
+|    time_elapsed    | 25219    |
+|    total_timesteps | 14573    |
+| train/             |          |
+|    actor_loss      | 20.2     |
+|    critic_loss     | 0.114    |
+|    ent_coef        | 0.0891   |
+|    ent_coef_loss   | 0.312    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 145720   |
+---------------------------------
+[EPISODE END] Step 14597, Length: 25, Success: True
+Step 14640: Mean reward: -0.97, Mean length: 27.2, Success rate: 100.00%
+[EPISODE END] Step 14689, Length: 92, Success: True
+[EPISODE END] Step 14718, Length: 29, Success: True
+[EPISODE END] Step 14743, Length: 25, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 236      |
+|    fps             | 0        |
+|    time_elapsed    | 25358    |
+|    total_timesteps | 14744    |
+| train/             |          |
+|    actor_loss      | 20.2     |
+|    critic_loss     | 0.123    |
+|    ent_coef        | 0.0902   |
+|    ent_coef_loss   | -0.134   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 147420   |
+---------------------------------
+Step 14760: Mean reward: -0.98, Mean length: 48.7, Success rate: 100.00%
+[EPISODE END] Step 14771, Length: 28, Success: True
+[EPISODE END] Step 14797, Length: 26, Success: True
+[EPISODE END] Step 14822, Length: 25, Success: True
+[EPISODE END] Step 14850, Length: 28, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 240      |
+|    fps             | 0        |
+|    time_elapsed    | 25446    |
+|    total_timesteps | 14851    |
+| train/             |          |
+|    actor_loss      | 20.1     |
+|    critic_loss     | 0.113    |
+|    ent_coef        | 0.09     |
+|    ent_coef_loss   | 0.14     |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 148500   |
+---------------------------------
+Step 14880: Mean reward: -0.97, Mean length: 26.8, Success rate: 100.00%
+[EPISODE END] Step 14902, Length: 52, Success: True
+Step 15000: Mean reward: -0.99, Mean length: 52.0, Success rate: 100.00%
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 15000: Success rate: 80.00%
+
+[EPISODE END] Step 15022, Length: 120, Success: False
+[EPISODE END] Step 15047, Length: 25, Success: True
+[EPISODE END] Step 15069, Length: 22, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 244      |
+|    fps             | 0        |
+|    time_elapsed    | 26207    |
+|    total_timesteps | 15070    |
+| train/             |          |
+|    actor_loss      | 20.6     |
+|    critic_loss     | 0.112    |
+|    ent_coef        | 0.088    |
+|    ent_coef_loss   | 0.0772   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 150680   |
+---------------------------------
+Step 15120: Mean reward: -0.98, Mean length: 55.7, Success rate: 66.67%
+[EPISODE END] Step 15144, Length: 75, Success: True
+[EPISODE END] Step 15166, Length: 22, Success: True
+[EPISODE END] Step 15189, Length: 23, Success: True
+[EPISODE END] Step 15214, Length: 25, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 248      |
+|    fps             | 0        |
+|    time_elapsed    | 26328    |
+|    total_timesteps | 15215    |
+| train/             |          |
+|    actor_loss      | 20.3     |
+|    critic_loss     | 0.121    |
+|    ent_coef        | 0.0901   |
+|    ent_coef_loss   | -0.115   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 152140   |
+---------------------------------
+Step 15240: Mean reward: -0.97, Mean length: 36.2, Success rate: 100.00%
+[EPISODE END] Step 15245, Length: 31, Success: True
+[EPISODE END] Step 15273, Length: 28, Success: True
+Step 15360: Mean reward: -0.98, Mean length: 29.5, Success rate: 100.00%
+[EPISODE END] Step 15393, Length: 120, Success: False
+[EPISODE END] Step 15415, Length: 22, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 252      |
+|    fps             | 0        |
+|    time_elapsed    | 26491    |
+|    total_timesteps | 15416    |
+| train/             |          |
+|    actor_loss      | 20.2     |
+|    critic_loss     | 0.111    |
+|    ent_coef        | 0.0905   |
+|    ent_coef_loss   | 0.00238  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 154140   |
+---------------------------------
+Step 15480: Mean reward: -0.99, Mean length: 71.0, Success rate: 50.00%
+[EPISODE END] Step 15535, Length: 120, Success: False
+[EPISODE END] Step 15569, Length: 34, Success: True
+Step 15600: Mean reward: -0.99, Mean length: 77.0, Success rate: 50.00%
+[EPISODE END] Step 15689, Length: 120, Success: False
+Step 15720: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 15755, Length: 66, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 256      |
+|    fps             | 0        |
+|    time_elapsed    | 26770    |
+|    total_timesteps | 15756    |
+| train/             |          |
+|    actor_loss      | 20.4     |
+|    critic_loss     | 0.134    |
+|    ent_coef        | 0.0898   |
+|    ent_coef_loss   | 0.147    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 157540   |
+---------------------------------
+[EPISODE END] Step 15779, Length: 24, Success: True
+[EPISODE END] Step 15803, Length: 24, Success: True
+[EPISODE END] Step 15826, Length: 23, Success: True
+Step 15840: Mean reward: -0.97, Mean length: 34.2, Success rate: 100.00%
+[EPISODE END] Step 15946, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 260      |
+|    fps             | 0        |
+|    time_elapsed    | 26924    |
+|    total_timesteps | 15947    |
+| train/             |          |
+|    actor_loss      | 20.1     |
+|    critic_loss     | 0.122    |
+|    ent_coef        | 0.0906   |
+|    ent_coef_loss   | 0.224    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 159460   |
+---------------------------------
+Step 15960: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 15966, Length: 20, Success: True
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 16000: Success rate: 75.00%
+
+Step 16080: Mean reward: -0.99, Mean length: 20.0, Success rate: 100.00%
+[EPISODE END] Step 16086, Length: 120, Success: False
+[EPISODE END] Step 16109, Length: 23, Success: True
+[EPISODE END] Step 16133, Length: 24, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 264      |
+|    fps             | 0        |
+|    time_elapsed    | 27691    |
+|    total_timesteps | 16134    |
+| train/             |          |
+|    actor_loss      | 20.5     |
+|    critic_loss     | 0.124    |
+|    ent_coef        | 0.0893   |
+|    ent_coef_loss   | 0.0914   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 161320   |
+---------------------------------
+Step 16200: Mean reward: -0.98, Mean length: 55.7, Success rate: 66.67%
+[EPISODE END] Step 16253, Length: 120, Success: False
+[EPISODE END] Step 16288, Length: 35, Success: True
+[EPISODE END] Step 16317, Length: 29, Success: True
+Step 16320: Mean reward: -0.98, Mean length: 61.3, Success rate: 66.67%
+[EPISODE END] Step 16346, Length: 29, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 268      |
+|    fps             | 0        |
+|    time_elapsed    | 27862    |
+|    total_timesteps | 16347    |
+| train/             |          |
+|    actor_loss      | 20.6     |
+|    critic_loss     | 0.315    |
+|    ent_coef        | 0.0909   |
+|    ent_coef_loss   | -0.376   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 163460   |
+---------------------------------
+[EPISODE END] Step 16370, Length: 24, Success: True
+[EPISODE END] Step 16397, Length: 27, Success: True
+[EPISODE END] Step 16422, Length: 25, Success: True
+Step 16440: Mean reward: -0.97, Mean length: 26.2, Success rate: 100.00%
+[EPISODE END] Step 16450, Length: 28, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 272      |
+|    fps             | 0        |
+|    time_elapsed    | 27946    |
+|    total_timesteps | 16451    |
+| train/             |          |
+|    actor_loss      | 20.5     |
+|    critic_loss     | 0.127    |
+|    ent_coef        | 0.091    |
+|    ent_coef_loss   | -0.159   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 164500   |
+---------------------------------
+[EPISODE END] Step 16472, Length: 22, Success: True
+[EPISODE END] Step 16497, Length: 25, Success: True
+[EPISODE END] Step 16531, Length: 34, Success: True
+[EPISODE END] Step 16553, Length: 22, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 276      |
+|    fps             | 0        |
+|    time_elapsed    | 28028    |
+|    total_timesteps | 16554    |
+| train/             |          |
+|    actor_loss      | 20.1     |
+|    critic_loss     | 0.113    |
+|    ent_coef        | 0.0917   |
+|    ent_coef_loss   | 0.0992   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 165520   |
+---------------------------------
+Step 16560: Mean reward: -0.96, Mean length: 26.2, Success rate: 100.00%
+[EPISODE END] Step 16584, Length: 31, Success: True
+[EPISODE END] Step 16608, Length: 24, Success: True
+[EPISODE END] Step 16637, Length: 29, Success: True
+[EPISODE END] Step 16662, Length: 25, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 280      |
+|    fps             | 0        |
+|    time_elapsed    | 28116    |
+|    total_timesteps | 16663    |
+| train/             |          |
+|    actor_loss      | 19.9     |
+|    critic_loss     | 0.127    |
+|    ent_coef        | 0.0902   |
+|    ent_coef_loss   | -0.255   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 166620   |
+---------------------------------
+Step 16680: Mean reward: -0.97, Mean length: 27.2, Success rate: 100.00%
+[EPISODE END] Step 16685, Length: 23, Success: True
+Step 16800: Mean reward: -0.99, Mean length: 23.0, Success rate: 100.00%
+[EPISODE END] Step 16805, Length: 120, Success: False
+Step 16920: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 16925, Length: 120, Success: False
+[EPISODE END] Step 16947, Length: 22, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 284      |
+|    fps             | 0        |
+|    time_elapsed    | 28338    |
+|    total_timesteps | 16948    |
+| train/             |          |
+|    actor_loss      | 20       |
+|    critic_loss     | 0.115    |
+|    ent_coef        | 0.0893   |
+|    ent_coef_loss   | 0.0837   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 169460   |
+---------------------------------
+[EPISODE END] Step 16970, Length: 23, Success: True
+[EPISODE END] Step 16998, Length: 28, Success: True
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 17000: Success rate: 75.00%
+
+[EPISODE END] Step 17023, Length: 25, Success: True
+Step 17040: Mean reward: -0.97, Mean length: 43.6, Success rate: 80.00%
+[EPISODE END] Step 17143, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 288      |
+|    fps             | 0        |
+|    time_elapsed    | 29084    |
+|    total_timesteps | 17144    |
+| train/             |          |
+|    actor_loss      | 20.1     |
+|    critic_loss     | 0.121    |
+|    ent_coef        | 0.09     |
+|    ent_coef_loss   | -0.0745  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 171420   |
+---------------------------------
+Step 17160: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 17165, Length: 22, Success: True
+Step 17280: Mean reward: -0.99, Mean length: 22.0, Success rate: 100.00%
+[EPISODE END] Step 17285, Length: 120, Success: False
+[EPISODE END] Step 17313, Length: 28, Success: True
+[EPISODE END] Step 17350, Length: 37, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 292      |
+|    fps             | 0        |
+|    time_elapsed    | 29252    |
+|    total_timesteps | 17351    |
+| train/             |          |
+|    actor_loss      | 19.9     |
+|    critic_loss     | 0.13     |
+|    ent_coef        | 0.0897   |
+|    ent_coef_loss   | 0.0755   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 173500   |
+---------------------------------
+[EPISODE END] Step 17378, Length: 28, Success: True
+Step 17400: Mean reward: -0.98, Mean length: 53.2, Success rate: 75.00%
+[EPISODE END] Step 17401, Length: 23, Success: True
+[EPISODE END] Step 17428, Length: 27, Success: True
+Step 17520: Mean reward: -0.98, Mean length: 25.0, Success rate: 100.00%
+[EPISODE END] Step 17543, Length: 115, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 296      |
+|    fps             | 0        |
+|    time_elapsed    | 29408    |
+|    total_timesteps | 17544    |
+| train/             |          |
+|    actor_loss      | 20.1     |
+|    critic_loss     | 0.113    |
+|    ent_coef        | 0.0879   |
+|    ent_coef_loss   | 0.172    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 175420   |
+---------------------------------
+[EPISODE END] Step 17573, Length: 30, Success: True
+[EPISODE END] Step 17597, Length: 24, Success: True
+[EPISODE END] Step 17625, Length: 28, Success: True
+Step 17640: Mean reward: -0.97, Mean length: 49.2, Success rate: 100.00%
+[EPISODE END] Step 17652, Length: 27, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 300      |
+|    fps             | 0        |
+|    time_elapsed    | 29497    |
+|    total_timesteps | 17653    |
+| train/             |          |
+|    actor_loss      | 20.2     |
+|    critic_loss     | 0.106    |
+|    ent_coef        | 0.0887   |
+|    ent_coef_loss   | -0.0455  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 176520   |
+---------------------------------
+[EPISODE END] Step 17678, Length: 26, Success: True
+[EPISODE END] Step 17698, Length: 20, Success: True
+[EPISODE END] Step 17725, Length: 27, Success: True
+Step 17760: Mean reward: -0.97, Mean length: 25.0, Success rate: 100.00%
+[EPISODE END] Step 17845, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 304      |
+|    fps             | 0        |
+|    time_elapsed    | 29652    |
+|    total_timesteps | 17846    |
+| train/             |          |
+|    actor_loss      | 20.3     |
+|    critic_loss     | 0.125    |
+|    ent_coef        | 0.0887   |
+|    ent_coef_loss   | 0.0389   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 178440   |
+---------------------------------
+Step 17880: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 17880, Length: 35, Success: True
+[EPISODE END] Step 17910, Length: 30, Success: True
+Step 18000: Mean reward: -0.98, Mean length: 32.5, Success rate: 100.00%
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 18000: Success rate: 75.00%
+
+[EPISODE END] Step 18030, Length: 120, Success: False
+[EPISODE END] Step 18064, Length: 34, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 308      |
+|    fps             | 0        |
+|    time_elapsed    | 30428    |
+|    total_timesteps | 18065    |
+| train/             |          |
+|    actor_loss      | 20.3     |
+|    critic_loss     | 0.224    |
+|    ent_coef        | 0.0883   |
+|    ent_coef_loss   | -0.222   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 180640   |
+---------------------------------
+[EPISODE END] Step 18096, Length: 32, Success: True
+Step 18120: Mean reward: -0.98, Mean length: 62.0, Success rate: 66.67%
+[EPISODE END] Step 18123, Length: 27, Success: True
+[EPISODE END] Step 18170, Length: 47, Success: True
+[EPISODE END] Step 18193, Length: 23, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 312      |
+|    fps             | 0        |
+|    time_elapsed    | 30545    |
+|    total_timesteps | 18194    |
+| train/             |          |
+|    actor_loss      | 20.2     |
+|    critic_loss     | 0.132    |
+|    ent_coef        | 0.0898   |
+|    ent_coef_loss   | 0.0815   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 181920   |
+---------------------------------
+[EPISODE END] Step 18220, Length: 27, Success: True
+Step 18240: Mean reward: -0.97, Mean length: 31.0, Success rate: 100.00%
+[EPISODE END] Step 18247, Length: 27, Success: True
+[EPISODE END] Step 18273, Length: 26, Success: True
+[EPISODE END] Step 18301, Length: 28, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 316      |
+|    fps             | 0        |
+|    time_elapsed    | 30646    |
+|    total_timesteps | 18302    |
+| train/             |          |
+|    actor_loss      | 20       |
+|    critic_loss     | 0.118    |
+|    ent_coef        | 0.0899   |
+|    ent_coef_loss   | -0.0242  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 183000   |
+---------------------------------
+[EPISODE END] Step 18326, Length: 25, Success: True
+Step 18360: Mean reward: -0.97, Mean length: 26.5, Success rate: 100.00%
+[EPISODE END] Step 18361, Length: 35, Success: True
+[EPISODE END] Step 18387, Length: 26, Success: True
+Step 18480: Mean reward: -0.98, Mean length: 30.5, Success rate: 100.00%
+[EPISODE END] Step 18507, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 320      |
+|    fps             | 0        |
+|    time_elapsed    | 30837    |
+|    total_timesteps | 18508    |
+| train/             |          |
+|    actor_loss      | 20.2     |
+|    critic_loss     | 0.116    |
+|    ent_coef        | 0.0889   |
+|    ent_coef_loss   | 0.193    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 185060   |
+---------------------------------
+[EPISODE END] Step 18529, Length: 22, Success: True
+[EPISODE END] Step 18557, Length: 28, Success: True
+[EPISODE END] Step 18579, Length: 22, Success: True
+Step 18600: Mean reward: -0.98, Mean length: 48.0, Success rate: 75.00%
+[EPISODE END] Step 18606, Length: 27, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 324      |
+|    fps             | 0        |
+|    time_elapsed    | 30931    |
+|    total_timesteps | 18607    |
+| train/             |          |
+|    actor_loss      | 20       |
+|    critic_loss     | 0.113    |
+|    ent_coef        | 0.0887   |
+|    ent_coef_loss   | 0.175    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 186060   |
+---------------------------------
+Step 18720: Mean reward: -0.99, Mean length: 27.0, Success rate: 100.00%
+[EPISODE END] Step 18726, Length: 120, Success: False
+Step 18840: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 18846, Length: 120, Success: False
+[EPISODE END] Step 18874, Length: 28, Success: True
+[EPISODE END] Step 18915, Length: 41, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 328      |
+|    fps             | 0        |
+|    time_elapsed    | 31216    |
+|    total_timesteps | 18916    |
+| train/             |          |
+|    actor_loss      | 20       |
+|    critic_loss     | 0.148    |
+|    ent_coef        | 0.0888   |
+|    ent_coef_loss   | 0.0345   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 189140   |
+---------------------------------
+Step 18960: Mean reward: -0.98, Mean length: 63.0, Success rate: 66.67%
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 19000: Success rate: 85.00%
+
+[EPISODE END] Step 19035, Length: 120, Success: False
+[EPISODE END] Step 19057, Length: 22, Success: True
+Step 19080: Mean reward: -0.99, Mean length: 71.0, Success rate: 50.00%
+[EPISODE END] Step 19086, Length: 29, Success: True
+[EPISODE END] Step 19107, Length: 21, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 332      |
+|    fps             | 0        |
+|    time_elapsed    | 31981    |
+|    total_timesteps | 19108    |
+| train/             |          |
+|    actor_loss      | 20       |
+|    critic_loss     | 0.125    |
+|    ent_coef        | 0.0889   |
+|    ent_coef_loss   | -0.326   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 191060   |
+---------------------------------
+Step 19200: Mean reward: -0.98, Mean length: 25.0, Success rate: 100.00%
+[EPISODE END] Step 19227, Length: 120, Success: False
+Step 19320: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 19347, Length: 120, Success: False
+[EPISODE END] Step 19375, Length: 28, Success: True
+[EPISODE END] Step 19398, Length: 23, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 336      |
+|    fps             | 0        |
+|    time_elapsed    | 32248    |
+|    total_timesteps | 19399    |
+| train/             |          |
+|    actor_loss      | 19.9     |
+|    critic_loss     | 0.122    |
+|    ent_coef        | 0.089    |
+|    ent_coef_loss   | -0.108   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 193980   |
+---------------------------------
+[EPISODE END] Step 19424, Length: 26, Success: True
+Step 19440: Mean reward: -0.98, Mean length: 49.2, Success rate: 75.00%
+[EPISODE END] Step 19455, Length: 31, Success: True
+[EPISODE END] Step 19480, Length: 25, Success: True
+[EPISODE END] Step 19508, Length: 28, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 340      |
+|    fps             | 0        |
+|    time_elapsed    | 32350    |
+|    total_timesteps | 19509    |
+| train/             |          |
+|    actor_loss      | 19.6     |
+|    critic_loss     | 0.117    |
+|    ent_coef        | 0.0902   |
+|    ent_coef_loss   | 0.0351   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 195080   |
+---------------------------------
+[EPISODE END] Step 19547, Length: 39, Success: True
+Step 19560: Mean reward: -0.97, Mean length: 30.8, Success rate: 100.00%
+[EPISODE END] Step 19572, Length: 25, Success: True
+[EPISODE END] Step 19625, Length: 53, Success: True
+Step 19680: Mean reward: -0.98, Mean length: 39.0, Success rate: 100.00%
+[EPISODE END] Step 19745, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 344      |
+|    fps             | 0        |
+|    time_elapsed    | 32565    |
+|    total_timesteps | 19746    |
+| train/             |          |
+|    actor_loss      | 19.8     |
+|    critic_loss     | 0.123    |
+|    ent_coef        | 0.089    |
+|    ent_coef_loss   | 0.0145   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 197440   |
+---------------------------------
+[EPISODE END] Step 19768, Length: 23, Success: True
+[EPISODE END] Step 19794, Length: 26, Success: True
+Step 19800: Mean reward: -0.98, Mean length: 56.3, Success rate: 66.67%
+[EPISODE END] Step 19814, Length: 20, Success: True
+[EPISODE END] Step 19839, Length: 25, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 348      |
+|    fps             | 0        |
+|    time_elapsed    | 32653    |
+|    total_timesteps | 19840    |
+| train/             |          |
+|    actor_loss      | 19.6     |
+|    critic_loss     | 0.124    |
+|    ent_coef        | 0.0882   |
+|    ent_coef_loss   | 0.0438   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 198380   |
+---------------------------------
+[EPISODE END] Step 19860, Length: 21, Success: True
+Step 19920: Mean reward: -0.98, Mean length: 22.0, Success rate: 100.00%
+[EPISODE END] Step 19980, Length: 120, Success: False
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 20000: Success rate: 90.00%
+
+[EPISODE END] Step 20017, Length: 37, Success: True
+Step 20040: Mean reward: -0.99, Mean length: 78.5, Success rate: 50.00%
+[EPISODE END] Step 20137, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 352      |
+|    fps             | 0        |
+|    time_elapsed    | 33509    |
+|    total_timesteps | 20138    |
+| train/             |          |
+|    actor_loss      | 19.6     |
+|    critic_loss     | 0.123    |
+|    ent_coef        | 0.088    |
+|    ent_coef_loss   | 0.28     |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 201360   |
+---------------------------------
+Step 20160: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 20257, Length: 120, Success: False
+Step 20280: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 20284, Length: 27, Success: True
+[EPISODE END] Step 20347, Length: 63, Success: True
+[EPISODE END] Step 20378, Length: 31, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 356      |
+|    fps             | 0        |
+|    time_elapsed    | 33729    |
+|    total_timesteps | 20379    |
+| train/             |          |
+|    actor_loss      | 20       |
+|    critic_loss     | 0.139    |
+|    ent_coef        | 0.0882   |
+|    ent_coef_loss   | 0.0171   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 203780   |
+---------------------------------
+Step 20400: Mean reward: -0.98, Mean length: 40.3, Success rate: 100.00%
+[EPISODE END] Step 20404, Length: 26, Success: True
+[EPISODE END] Step 20429, Length: 25, Success: True
+[EPISODE END] Step 20465, Length: 36, Success: True
+[EPISODE END] Step 20488, Length: 23, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 360      |
+|    fps             | 0        |
+|    time_elapsed    | 33831    |
+|    total_timesteps | 20489    |
+| train/             |          |
+|    actor_loss      | 20       |
+|    critic_loss     | 0.122    |
+|    ent_coef        | 0.0886   |
+|    ent_coef_loss   | 0.074    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 204880   |
+---------------------------------
+Step 20520: Mean reward: -0.97, Mean length: 27.5, Success rate: 100.00%
+[EPISODE END] Step 20608, Length: 120, Success: False
+[EPISODE END] Step 20628, Length: 20, Success: True
+Step 20640: Mean reward: -0.99, Mean length: 70.0, Success rate: 50.00%
+[EPISODE END] Step 20655, Length: 27, Success: True
+[EPISODE END] Step 20678, Length: 23, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 364      |
+|    fps             | 0        |
+|    time_elapsed    | 34005    |
+|    total_timesteps | 20679    |
+| train/             |          |
+|    actor_loss      | 19.9     |
+|    critic_loss     | 0.123    |
+|    ent_coef        | 0.089    |
+|    ent_coef_loss   | -0.143   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 206780   |
+---------------------------------
+[EPISODE END] Step 20702, Length: 24, Success: True
+[EPISODE END] Step 20726, Length: 24, Success: True
+Step 20760: Mean reward: -0.97, Mean length: 24.5, Success rate: 100.00%
+[EPISODE END] Step 20846, Length: 120, Success: False
+Step 20880: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 20966, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 368      |
+|    fps             | 0        |
+|    time_elapsed    | 34269    |
+|    total_timesteps | 20967    |
+| train/             |          |
+|    actor_loss      | 20.2     |
+|    critic_loss     | 0.136    |
+|    ent_coef        | 0.0887   |
+|    ent_coef_loss   | 0.0948   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 209660   |
+---------------------------------
+[EPISODE END] Step 20999, Length: 33, Success: True
+Step 21000: Mean reward: -0.99, Mean length: 76.5, Success rate: 50.00%
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 21000: Success rate: 75.00%
+
+[EPISODE END] Step 21027, Length: 28, Success: True
+[EPISODE END] Step 21051, Length: 24, Success: True
+[EPISODE END] Step 21079, Length: 28, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 372      |
+|    fps             | 0        |
+|    time_elapsed    | 35188    |
+|    total_timesteps | 21080    |
+| train/             |          |
+|    actor_loss      | 20       |
+|    critic_loss     | 0.12     |
+|    ent_coef        | 0.0886   |
+|    ent_coef_loss   | 0.138    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 210780   |
+---------------------------------
+[EPISODE END] Step 21112, Length: 33, Success: True
+Step 21120: Mean reward: -0.97, Mean length: 28.2, Success rate: 100.00%
+[EPISODE END] Step 21134, Length: 22, Success: True
+[EPISODE END] Step 21159, Length: 25, Success: True
+[EPISODE END] Step 21184, Length: 25, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 376      |
+|    fps             | 0        |
+|    time_elapsed    | 35287    |
+|    total_timesteps | 21185    |
+| train/             |          |
+|    actor_loss      | 19.8     |
+|    critic_loss     | 0.125    |
+|    ent_coef        | 0.0886   |
+|    ent_coef_loss   | 0.181    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 211840   |
+---------------------------------
+[EPISODE END] Step 21211, Length: 27, Success: True
+Step 21240: Mean reward: -0.97, Mean length: 24.8, Success rate: 100.00%
+[EPISODE END] Step 21264, Length: 53, Success: True
+[EPISODE END] Step 21290, Length: 26, Success: True
+[EPISODE END] Step 21319, Length: 29, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 380      |
+|    fps             | 0        |
+|    time_elapsed    | 35413    |
+|    total_timesteps | 21320    |
+| train/             |          |
+|    actor_loss      | 19.7     |
+|    critic_loss     | 0.115    |
+|    ent_coef        | 0.0884   |
+|    ent_coef_loss   | 0.0663   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 213180   |
+---------------------------------
+[EPISODE END] Step 21345, Length: 26, Success: True
+Step 21360: Mean reward: -0.97, Mean length: 33.5, Success rate: 100.00%
+[EPISODE END] Step 21465, Length: 120, Success: False
+Step 21480: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 21491, Length: 26, Success: True
+Step 21600: Mean reward: -0.99, Mean length: 26.0, Success rate: 100.00%
+[EPISODE END] Step 21611, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 384      |
+|    fps             | 0        |
+|    time_elapsed    | 35681    |
+|    total_timesteps | 21612    |
+| train/             |          |
+|    actor_loss      | 19.9     |
+|    critic_loss     | 0.146    |
+|    ent_coef        | 0.0889   |
+|    ent_coef_loss   | -0.201   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 216100   |
+---------------------------------
+[EPISODE END] Step 21637, Length: 26, Success: True
+[EPISODE END] Step 21665, Length: 28, Success: True
+Step 21720: Mean reward: -0.98, Mean length: 58.0, Success rate: 66.67%
+[EPISODE END] Step 21785, Length: 120, Success: False
+[EPISODE END] Step 21809, Length: 24, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 388      |
+|    fps             | 0        |
+|    time_elapsed    | 35864    |
+|    total_timesteps | 21810    |
+| train/             |          |
+|    actor_loss      | 19.8     |
+|    critic_loss     | 0.152    |
+|    ent_coef        | 0.0882   |
+|    ent_coef_loss   | 0.106    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 218080   |
+---------------------------------
+[EPISODE END] Step 21835, Length: 26, Success: True
+Step 21840: Mean reward: -0.98, Mean length: 56.7, Success rate: 66.67%
+[EPISODE END] Step 21864, Length: 29, Success: True
+[EPISODE END] Step 21885, Length: 21, Success: True
+[EPISODE END] Step 21952, Length: 67, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 392      |
+|    fps             | 0        |
+|    time_elapsed    | 35996    |
+|    total_timesteps | 21953    |
+| train/             |          |
+|    actor_loss      | 20.5     |
+|    critic_loss     | 0.142    |
+|    ent_coef        | 0.0897   |
+|    ent_coef_loss   | -0.0401  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 219520   |
+---------------------------------
+Step 21960: Mean reward: -0.98, Mean length: 39.0, Success rate: 100.00%
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 22000: Success rate: 80.00%
+
+[EPISODE END] Step 22072, Length: 120, Success: False
+Step 22080: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 22192, Length: 120, Success: False
+Step 22200: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 22296, Length: 104, Success: True
+Step 22320: Mean reward: -0.99, Mean length: 104.0, Success rate: 100.00%
+[EPISODE END] Step 22416, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 396      |
+|    fps             | 0        |
+|    time_elapsed    | 36981    |
+|    total_timesteps | 22417    |
+| train/             |          |
+|    actor_loss      | 20.5     |
+|    critic_loss     | 0.168    |
+|    ent_coef        | 0.0896   |
+|    ent_coef_loss   | -0.0503  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 224160   |
+---------------------------------
+Step 22440: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 22536, Length: 120, Success: False
+Step 22560: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 22585, Length: 49, Success: True
+[EPISODE END] Step 22606, Length: 21, Success: True
+[EPISODE END] Step 22633, Length: 27, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 400      |
+|    fps             | 0        |
+|    time_elapsed    | 37176    |
+|    total_timesteps | 22634    |
+| train/             |          |
+|    actor_loss      | 20.1     |
+|    critic_loss     | 0.164    |
+|    ent_coef        | 0.0909   |
+|    ent_coef_loss   | 0.25     |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 226320   |
+---------------------------------
+[EPISODE END] Step 22656, Length: 23, Success: True
+Step 22680: Mean reward: -0.97, Mean length: 30.0, Success rate: 100.00%
+[EPISODE END] Step 22776, Length: 120, Success: False
+Step 22800: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 22800, Length: 24, Success: True
+[EPISODE END] Step 22827, Length: 27, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 404      |
+|    fps             | 0        |
+|    time_elapsed    | 37345    |
+|    total_timesteps | 22828    |
+| train/             |          |
+|    actor_loss      | 20.6     |
+|    critic_loss     | 0.153    |
+|    ent_coef        | 0.0918   |
+|    ent_coef_loss   | 0.0789   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 228260   |
+---------------------------------
+[EPISODE END] Step 22853, Length: 26, Success: True
+[EPISODE END] Step 22877, Length: 24, Success: True
+[EPISODE END] Step 22901, Length: 24, Success: True
+Step 22920: Mean reward: -0.96, Mean length: 25.0, Success rate: 100.00%
+[EPISODE END] Step 22932, Length: 31, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 408      |
+|    fps             | 0        |
+|    time_elapsed    | 37440    |
+|    total_timesteps | 22933    |
+| train/             |          |
+|    actor_loss      | 20.3     |
+|    critic_loss     | 0.149    |
+|    ent_coef        | 0.0921   |
+|    ent_coef_loss   | -0.0274  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 229320   |
+---------------------------------
+[EPISODE END] Step 22954, Length: 22, Success: True
+[EPISODE END] Step 22976, Length: 22, Success: True
+[EPISODE END] Step 22997, Length: 21, Success: True
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 23000: Success rate: 85.00%
+
+[EPISODE END] Step 23023, Length: 26, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 412      |
+|    fps             | 0        |
+|    time_elapsed    | 38053    |
+|    total_timesteps | 23024    |
+| train/             |          |
+|    actor_loss      | 20.3     |
+|    critic_loss     | 0.141    |
+|    ent_coef        | 0.0907   |
+|    ent_coef_loss   | 0.0471   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 230220   |
+---------------------------------
+Step 23040: Mean reward: -0.96, Mean length: 24.4, Success rate: 100.00%
+[EPISODE END] Step 23143, Length: 120, Success: False
+Step 23160: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 23169, Length: 26, Success: True
+Step 23280: Mean reward: -0.99, Mean length: 26.0, Success rate: 100.00%
+[EPISODE END] Step 23289, Length: 120, Success: False
+[EPISODE END] Step 23313, Length: 24, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 416      |
+|    fps             | 0        |
+|    time_elapsed    | 38307    |
+|    total_timesteps | 23314    |
+| train/             |          |
+|    actor_loss      | 20.7     |
+|    critic_loss     | 0.145    |
+|    ent_coef        | 0.0897   |
+|    ent_coef_loss   | 0.0121   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 233120   |
+---------------------------------
+[EPISODE END] Step 23339, Length: 26, Success: True
+[EPISODE END] Step 23365, Length: 26, Success: True
+Step 23400: Mean reward: -0.98, Mean length: 49.0, Success rate: 75.00%
+[EPISODE END] Step 23485, Length: 120, Success: False
+[EPISODE END] Step 23517, Length: 32, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 420      |
+|    fps             | 0        |
+|    time_elapsed    | 38485    |
+|    total_timesteps | 23518    |
+| train/             |          |
+|    actor_loss      | 20.7     |
+|    critic_loss     | 0.17     |
+|    ent_coef        | 0.0887   |
+|    ent_coef_loss   | -0.132   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 235160   |
+---------------------------------
+Step 23520: Mean reward: -0.99, Mean length: 76.0, Success rate: 50.00%
+[EPISODE END] Step 23566, Length: 49, Success: True
+[EPISODE END] Step 23589, Length: 23, Success: True
+[EPISODE END] Step 23615, Length: 26, Success: True
+Step 23640: Mean reward: -0.98, Mean length: 32.7, Success rate: 100.00%
+[EPISODE END] Step 23642, Length: 27, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 424      |
+|    fps             | 0        |
+|    time_elapsed    | 38599    |
+|    total_timesteps | 23643    |
+| train/             |          |
+|    actor_loss      | 20.5     |
+|    critic_loss     | 0.144    |
+|    ent_coef        | 0.09     |
+|    ent_coef_loss   | 0.031    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 236420   |
+---------------------------------
+[EPISODE END] Step 23661, Length: 19, Success: True
+[EPISODE END] Step 23684, Length: 23, Success: True
+[EPISODE END] Step 23710, Length: 26, Success: True
+[EPISODE END] Step 23732, Length: 22, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 428      |
+|    fps             | 0        |
+|    time_elapsed    | 38680    |
+|    total_timesteps | 23733    |
+| train/             |          |
+|    actor_loss      | 20.5     |
+|    critic_loss     | 0.149    |
+|    ent_coef        | 0.0907   |
+|    ent_coef_loss   | 0.0469   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 237320   |
+---------------------------------
+[EPISODE END] Step 23758, Length: 26, Success: True
+Step 23760: Mean reward: -0.95, Mean length: 23.8, Success rate: 100.00%
+[EPISODE END] Step 23784, Length: 26, Success: True
+[EPISODE END] Step 23805, Length: 21, Success: True
+[EPISODE END] Step 23829, Length: 24, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 432      |
+|    fps             | 0        |
+|    time_elapsed    | 38767    |
+|    total_timesteps | 23830    |
+| train/             |          |
+|    actor_loss      | 20.4     |
+|    critic_loss     | 0.144    |
+|    ent_coef        | 0.0899   |
+|    ent_coef_loss   | -0.259   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 238280   |
+---------------------------------
+[EPISODE END] Step 23854, Length: 25, Success: True
+Step 23880: Mean reward: -0.97, Mean length: 24.0, Success rate: 100.00%
+[EPISODE END] Step 23974, Length: 120, Success: False
+Step 24000: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 24000: Success rate: 80.00%
+
+[EPISODE END] Step 24094, Length: 120, Success: False
+Step 24120: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 24214, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 436      |
+|    fps             | 0        |
+|    time_elapsed    | 39743    |
+|    total_timesteps | 24215    |
+| train/             |          |
+|    actor_loss      | 20.7     |
+|    critic_loss     | 0.165    |
+|    ent_coef        | 0.092    |
+|    ent_coef_loss   | -0.227   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 242140   |
+---------------------------------
+[EPISODE END] Step 24237, Length: 23, Success: True
+Step 24240: Mean reward: -0.99, Mean length: 71.5, Success rate: 50.00%
+[EPISODE END] Step 24259, Length: 22, Success: True
+[EPISODE END] Step 24289, Length: 30, Success: True
+[EPISODE END] Step 24314, Length: 25, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 440      |
+|    fps             | 0        |
+|    time_elapsed    | 39830    |
+|    total_timesteps | 24315    |
+| train/             |          |
+|    actor_loss      | 20.4     |
+|    critic_loss     | 0.146    |
+|    ent_coef        | 0.0917   |
+|    ent_coef_loss   | 0.0292   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 243140   |
+---------------------------------
+[EPISODE END] Step 24349, Length: 35, Success: True
+Step 24360: Mean reward: -0.97, Mean length: 28.0, Success rate: 100.00%
+[EPISODE END] Step 24369, Length: 20, Success: True
+Step 24480: Mean reward: -0.99, Mean length: 20.0, Success rate: 100.00%
+[EPISODE END] Step 24489, Length: 120, Success: False
+[EPISODE END] Step 24541, Length: 52, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 444      |
+|    fps             | 0        |
+|    time_elapsed    | 40028    |
+|    total_timesteps | 24542    |
+| train/             |          |
+|    actor_loss      | 20.4     |
+|    critic_loss     | 0.163    |
+|    ent_coef        | 0.0914   |
+|    ent_coef_loss   | -0.036   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 245400   |
+---------------------------------
+[EPISODE END] Step 24566, Length: 25, Success: True
+[EPISODE END] Step 24592, Length: 26, Success: True
+Step 24600: Mean reward: -0.98, Mean length: 55.8, Success rate: 75.00%
+[EPISODE END] Step 24622, Length: 30, Success: True
+Step 24720: Mean reward: -0.99, Mean length: 30.0, Success rate: 100.00%
+[EPISODE END] Step 24742, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 448      |
+|    fps             | 0        |
+|    time_elapsed    | 40206    |
+|    total_timesteps | 24743    |
+| train/             |          |
+|    actor_loss      | 20.4     |
+|    critic_loss     | 0.174    |
+|    ent_coef        | 0.0922   |
+|    ent_coef_loss   | 0.133    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 247420   |
+---------------------------------
+[EPISODE END] Step 24767, Length: 25, Success: True
+Step 24840: Mean reward: -0.99, Mean length: 72.5, Success rate: 50.00%
+[EPISODE END] Step 24887, Length: 120, Success: False
+Step 24960: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 25000: Success rate: 75.00%
+
+[EPISODE END] Step 25007, Length: 120, Success: False
+[EPISODE END] Step 25030, Length: 23, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 452      |
+|    fps             | 0        |
+|    time_elapsed    | 41117    |
+|    total_timesteps | 25031    |
+| train/             |          |
+|    actor_loss      | 20.4     |
+|    critic_loss     | 0.176    |
+|    ent_coef        | 0.0914   |
+|    ent_coef_loss   | 0.318    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 250300   |
+---------------------------------
+[EPISODE END] Step 25052, Length: 22, Success: True
+[EPISODE END] Step 25077, Length: 25, Success: True
+Step 25080: Mean reward: -0.98, Mean length: 47.5, Success rate: 75.00%
+[EPISODE END] Step 25103, Length: 26, Success: True
+[EPISODE END] Step 25128, Length: 25, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 456      |
+|    fps             | 0        |
+|    time_elapsed    | 41208    |
+|    total_timesteps | 25129    |
+| train/             |          |
+|    actor_loss      | 20.1     |
+|    critic_loss     | 0.158    |
+|    ent_coef        | 0.0913   |
+|    ent_coef_loss   | -0.161   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 251280   |
+---------------------------------
+[EPISODE END] Step 25159, Length: 31, Success: True
+[EPISODE END] Step 25183, Length: 24, Success: True
+Step 25200: Mean reward: -0.97, Mean length: 26.5, Success rate: 100.00%
+[EPISODE END] Step 25208, Length: 25, Success: True
+[EPISODE END] Step 25244, Length: 36, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 460      |
+|    fps             | 0        |
+|    time_elapsed    | 41315    |
+|    total_timesteps | 25245    |
+| train/             |          |
+|    actor_loss      | 20.4     |
+|    critic_loss     | 0.171    |
+|    ent_coef        | 0.0918   |
+|    ent_coef_loss   | -0.0982  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 252440   |
+---------------------------------
+[EPISODE END] Step 25274, Length: 30, Success: True
+[EPISODE END] Step 25317, Length: 43, Success: True
+Step 25320: Mean reward: -0.97, Mean length: 33.5, Success rate: 100.00%
+[EPISODE END] Step 25342, Length: 25, Success: True
+[EPISODE END] Step 25368, Length: 26, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 464      |
+|    fps             | 0        |
+|    time_elapsed    | 41428    |
+|    total_timesteps | 25369    |
+| train/             |          |
+|    actor_loss      | 20.1     |
+|    critic_loss     | 0.152    |
+|    ent_coef        | 0.0914   |
+|    ent_coef_loss   | -0.0268  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 253680   |
+---------------------------------
+[EPISODE END] Step 25392, Length: 24, Success: True
+[EPISODE END] Step 25421, Length: 29, Success: True
+Step 25440: Mean reward: -0.97, Mean length: 26.0, Success rate: 100.00%
+[EPISODE END] Step 25446, Length: 25, Success: True
+[EPISODE END] Step 25467, Length: 21, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 468      |
+|    fps             | 0        |
+|    time_elapsed    | 41517    |
+|    total_timesteps | 25468    |
+| train/             |          |
+|    actor_loss      | 20       |
+|    critic_loss     | 0.152    |
+|    ent_coef        | 0.0915   |
+|    ent_coef_loss   | 0.104    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 254660   |
+---------------------------------
+Step 25560: Mean reward: -0.98, Mean length: 23.0, Success rate: 100.00%
+[EPISODE END] Step 25587, Length: 120, Success: False
+[EPISODE END] Step 25608, Length: 21, Success: True
+[EPISODE END] Step 25637, Length: 29, Success: True
+[EPISODE END] Step 25660, Length: 23, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 472      |
+|    fps             | 0        |
+|    time_elapsed    | 41687    |
+|    total_timesteps | 25661    |
+| train/             |          |
+|    actor_loss      | 20.1     |
+|    critic_loss     | 0.151    |
+|    ent_coef        | 0.0909   |
+|    ent_coef_loss   | -0.0878  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 256600   |
+---------------------------------
+Step 25680: Mean reward: -0.98, Mean length: 48.2, Success rate: 75.00%
+[EPISODE END] Step 25687, Length: 27, Success: True
+Step 25800: Mean reward: -0.99, Mean length: 27.0, Success rate: 100.00%
+[EPISODE END] Step 25807, Length: 120, Success: False
+[EPISODE END] Step 25829, Length: 22, Success: True
+[EPISODE END] Step 25854, Length: 25, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 476      |
+|    fps             | 0        |
+|    time_elapsed    | 41857    |
+|    total_timesteps | 25855    |
+| train/             |          |
+|    actor_loss      | 20.1     |
+|    critic_loss     | 0.183    |
+|    ent_coef        | 0.0917   |
+|    ent_coef_loss   | -0.0555  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 258540   |
+---------------------------------
+[EPISODE END] Step 25914, Length: 60, Success: True
+Step 25920: Mean reward: -0.98, Mean length: 56.8, Success rate: 75.00%
+[EPISODE END] Step 25940, Length: 26, Success: True
+[EPISODE END] Step 25967, Length: 27, Success: True
+[EPISODE END] Step 25992, Length: 25, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 480      |
+|    fps             | 0        |
+|    time_elapsed    | 41979    |
+|    total_timesteps | 25993    |
+| train/             |          |
+|    actor_loss      | 19.8     |
+|    critic_loss     | 0.15     |
+|    ent_coef        | 0.0927   |
+|    ent_coef_loss   | -0.0966  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 259920   |
+---------------------------------
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 26000: Success rate: 80.00%
+
+[EPISODE END] Step 26014, Length: 22, Success: True
+[EPISODE END] Step 26034, Length: 20, Success: True
+Step 26040: Mean reward: -0.96, Mean length: 24.0, Success rate: 100.00%
+[EPISODE END] Step 26077, Length: 43, Success: True
+[EPISODE END] Step 26110, Length: 33, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 484      |
+|    fps             | 0        |
+|    time_elapsed    | 42676    |
+|    total_timesteps | 26111    |
+| train/             |          |
+|    actor_loss      | 20       |
+|    critic_loss     | 0.128    |
+|    ent_coef        | 0.0908   |
+|    ent_coef_loss   | 0.216    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 261100   |
+---------------------------------
+[EPISODE END] Step 26134, Length: 24, Success: True
+[EPISODE END] Step 26157, Length: 23, Success: True
+Step 26160: Mean reward: -0.97, Mean length: 30.8, Success rate: 100.00%
+[EPISODE END] Step 26178, Length: 21, Success: True
+[EPISODE END] Step 26202, Length: 24, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 488      |
+|    fps             | 0        |
+|    time_elapsed    | 42758    |
+|    total_timesteps | 26203    |
+| train/             |          |
+|    actor_loss      | 19.9     |
+|    critic_loss     | 0.162    |
+|    ent_coef        | 0.0923   |
+|    ent_coef_loss   | -0.232   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 262020   |
+---------------------------------
+[EPISODE END] Step 26229, Length: 27, Success: True
+[EPISODE END] Step 26255, Length: 26, Success: True
+[EPISODE END] Step 26276, Length: 21, Success: True
+Step 26280: Mean reward: -0.96, Mean length: 23.8, Success rate: 100.00%
+[EPISODE END] Step 26310, Length: 34, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 492      |
+|    fps             | 0        |
+|    time_elapsed    | 42852    |
+|    total_timesteps | 26311    |
+| train/             |          |
+|    actor_loss      | 19.8     |
+|    critic_loss     | 0.138    |
+|    ent_coef        | 0.0921   |
+|    ent_coef_loss   | 0.0569   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 263100   |
+---------------------------------
+[EPISODE END] Step 26338, Length: 28, Success: True
+[EPISODE END] Step 26362, Length: 24, Success: True
+[EPISODE END] Step 26384, Length: 22, Success: True
+Step 26400: Mean reward: -0.97, Mean length: 27.0, Success rate: 100.00%
+[EPISODE END] Step 26504, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 496      |
+|    fps             | 0        |
+|    time_elapsed    | 43018    |
+|    total_timesteps | 26505    |
+| train/             |          |
+|    actor_loss      | 19.9     |
+|    critic_loss     | 0.131    |
+|    ent_coef        | 0.0911   |
+|    ent_coef_loss   | -0.208   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 265040   |
+---------------------------------
+Step 26520: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 26544, Length: 40, Success: True
+[EPISODE END] Step 26568, Length: 24, Success: True
+[EPISODE END] Step 26595, Length: 27, Success: True
+[EPISODE END] Step 26618, Length: 23, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 500      |
+|    fps             | 0        |
+|    time_elapsed    | 43114    |
+|    total_timesteps | 26619    |
+| train/             |          |
+|    actor_loss      | 19.5     |
+|    critic_loss     | 0.14     |
+|    ent_coef        | 0.0906   |
+|    ent_coef_loss   | -0.094   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 266180   |
+---------------------------------
+Step 26640: Mean reward: -0.97, Mean length: 28.5, Success rate: 100.00%
+[EPISODE END] Step 26643, Length: 25, Success: True
+[EPISODE END] Step 26670, Length: 27, Success: True
+[EPISODE END] Step 26693, Length: 23, Success: True
+[EPISODE END] Step 26722, Length: 29, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 504      |
+|    fps             | 0        |
+|    time_elapsed    | 43202    |
+|    total_timesteps | 26723    |
+| train/             |          |
+|    actor_loss      | 19.8     |
+|    critic_loss     | 0.136    |
+|    ent_coef        | 0.0892   |
+|    ent_coef_loss   | -0.024   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 267220   |
+---------------------------------
+[EPISODE END] Step 26745, Length: 23, Success: True
+Step 26760: Mean reward: -0.96, Mean length: 25.4, Success rate: 100.00%
+[EPISODE END] Step 26771, Length: 26, Success: True
+[EPISODE END] Step 26795, Length: 24, Success: True
+Step 26880: Mean reward: -0.98, Mean length: 25.0, Success rate: 100.00%
+[EPISODE END] Step 26915, Length: 120, Success: False
+---------------------------------
+| time/              |          |
+|    episodes        | 508      |
+|    fps             | 0        |
+|    time_elapsed    | 43361    |
+|    total_timesteps | 26916    |
+| train/             |          |
+|    actor_loss      | 19.7     |
+|    critic_loss     | 0.131    |
+|    ent_coef        | 0.0905   |
+|    ent_coef_loss   | -0.0653  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 269140   |
+---------------------------------
+Step 27000: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 27000: Success rate: 85.00%
+
+[EPISODE END] Step 27005, Length: 90, Success: True
+[EPISODE END] Step 27031, Length: 26, Success: True
+[EPISODE END] Step 27056, Length: 25, Success: True
+[EPISODE END] Step 27078, Length: 22, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 512      |
+|    fps             | 0        |
+|    time_elapsed    | 43976    |
+|    total_timesteps | 27079    |
+| train/             |          |
+|    actor_loss      | 20       |
+|    critic_loss     | 0.13     |
+|    ent_coef        | 0.0908   |
+|    ent_coef_loss   | 0.00148  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 270780   |
+---------------------------------
+[EPISODE END] Step 27103, Length: 25, Success: True
+Step 27120: Mean reward: -0.96, Mean length: 37.6, Success rate: 100.00%
+[EPISODE END] Step 27136, Length: 33, Success: True
+[EPISODE END] Step 27161, Length: 25, Success: True
+[EPISODE END] Step 27191, Length: 30, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 516      |
+|    fps             | 0        |
+|    time_elapsed    | 44074    |
+|    total_timesteps | 27192    |
+| train/             |          |
+|    actor_loss      | 19.7     |
+|    critic_loss     | 0.128    |
+|    ent_coef        | 0.0895   |
+|    ent_coef_loss   | -0.103   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 271900   |
+---------------------------------
+[EPISODE END] Step 27217, Length: 26, Success: True
+Step 27240: Mean reward: -0.97, Mean length: 28.5, Success rate: 100.00%
+[EPISODE END] Step 27245, Length: 28, Success: True
+[EPISODE END] Step 27268, Length: 23, Success: True
+[EPISODE END] Step 27287, Length: 19, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 520      |
+|    fps             | 0        |
+|    time_elapsed    | 44159    |
+|    total_timesteps | 27288    |
+| train/             |          |
+|    actor_loss      | 19.4     |
+|    critic_loss     | 0.133    |
+|    ent_coef        | 0.0906   |
+|    ent_coef_loss   | 0.0141   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 272860   |
+---------------------------------
+[EPISODE END] Step 27311, Length: 24, Success: True
+[EPISODE END] Step 27335, Length: 24, Success: True
+Step 27360: Mean reward: -0.96, Mean length: 23.6, Success rate: 100.00%
+[EPISODE END] Step 27362, Length: 27, Success: True
+[EPISODE END] Step 27385, Length: 23, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 524      |
+|    fps             | 0        |
+|    time_elapsed    | 44245    |
+|    total_timesteps | 27386    |
+| train/             |          |
+|    actor_loss      | 19.2     |
+|    critic_loss     | 0.134    |
+|    ent_coef        | 0.0889   |
+|    ent_coef_loss   | -0.0196  |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 273840   |
+---------------------------------
+[EPISODE END] Step 27413, Length: 28, Success: True
+[EPISODE END] Step 27440, Length: 27, Success: True
+[EPISODE END] Step 27464, Length: 24, Success: True
+Step 27480: Mean reward: -0.96, Mean length: 25.8, Success rate: 100.00%
+[EPISODE END] Step 27491, Length: 27, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 528      |
+|    fps             | 0        |
+|    time_elapsed    | 44337    |
+|    total_timesteps | 27492    |
+| train/             |          |
+|    actor_loss      | 19.7     |
+|    critic_loss     | 0.129    |
+|    ent_coef        | 0.0902   |
+|    ent_coef_loss   | 0.0596   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 274900   |
+---------------------------------
+[EPISODE END] Step 27512, Length: 21, Success: True
+[EPISODE END] Step 27536, Length: 24, Success: True
+[EPISODE END] Step 27558, Length: 22, Success: True
+[EPISODE END] Step 27581, Length: 23, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 532      |
+|    fps             | 0        |
+|    time_elapsed    | 44414    |
+|    total_timesteps | 27582    |
+| train/             |          |
+|    actor_loss      | 19.6     |
+|    critic_loss     | 0.135    |
+|    ent_coef        | 0.0903   |
+|    ent_coef_loss   | -0.109   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 275800   |
+---------------------------------
+Step 27600: Mean reward: -0.96, Mean length: 23.4, Success rate: 100.00%
+[EPISODE END] Step 27615, Length: 34, Success: True
+[EPISODE END] Step 27635, Length: 20, Success: True
+[EPISODE END] Step 27659, Length: 24, Success: True
+[EPISODE END] Step 27686, Length: 27, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 536      |
+|    fps             | 0        |
+|    time_elapsed    | 44503    |
+|    total_timesteps | 27687    |
+| train/             |          |
+|    actor_loss      | 19.1     |
+|    critic_loss     | 0.145    |
+|    ent_coef        | 0.0896   |
+|    ent_coef_loss   | 0.0454   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 276860   |
+---------------------------------
+[EPISODE END] Step 27709, Length: 23, Success: True
+Step 27720: Mean reward: -0.96, Mean length: 25.6, Success rate: 100.00%
+[EPISODE END] Step 27829, Length: 120, Success: False
+Step 27840: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 27949, Length: 120, Success: False
+Step 27960: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 27972, Length: 23, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 540      |
+|    fps             | 0        |
+|    time_elapsed    | 44737    |
+|    total_timesteps | 27973    |
+| train/             |          |
+|    actor_loss      | 19.3     |
+|    critic_loss     | 0.147    |
+|    ent_coef        | 0.088    |
+|    ent_coef_loss   | 0.348    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 279720   |
+---------------------------------
+Evaluating episode 1/20
+Evaluating episode 2/20
+Evaluating episode 3/20
+Evaluating episode 4/20
+Evaluating episode 5/20
+Evaluating episode 6/20
+Evaluating episode 7/20
+Evaluating episode 8/20
+Evaluating episode 9/20
+Evaluating episode 10/20
+Evaluating episode 11/20
+Evaluating episode 12/20
+Evaluating episode 13/20
+Evaluating episode 14/20
+Evaluating episode 15/20
+Evaluating episode 16/20
+Evaluating episode 17/20
+Evaluating episode 18/20
+Evaluating episode 19/20
+Evaluating episode 20/20
+
+[EVAL] Step 28000: Success rate: 85.00%
+
+[EPISODE END] Step 28002, Length: 30, Success: True
+[EPISODE END] Step 28025, Length: 23, Success: True
+[EPISODE END] Step 28051, Length: 26, Success: True
+[EPISODE END] Step 28075, Length: 24, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 544      |
+|    fps             | 0        |
+|    time_elapsed    | 45294    |
+|    total_timesteps | 28076    |
+| train/             |          |
+|    actor_loss      | 19.2     |
+|    critic_loss     | 0.144    |
+|    ent_coef        | 0.088    |
+|    ent_coef_loss   | 0.116    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 280740   |
+---------------------------------
+Step 28080: Mean reward: -0.96, Mean length: 25.2, Success rate: 100.00%
+[EPISODE END] Step 28108, Length: 33, Success: True
+[EPISODE END] Step 28134, Length: 26, Success: True
+[EPISODE END] Step 28157, Length: 23, Success: True
+Step 28200: Mean reward: -0.98, Mean length: 27.3, Success rate: 100.00%
+[EPISODE END] Step 28224, Length: 67, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 548      |
+|    fps             | 0        |
+|    time_elapsed    | 45419    |
+|    total_timesteps | 28225    |
+| train/             |          |
+|    actor_loss      | 19.1     |
+|    critic_loss     | 0.144    |
+|    ent_coef        | 0.0888   |
+|    ent_coef_loss   | 0.315    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 282240   |
+---------------------------------
+[EPISODE END] Step 28250, Length: 26, Success: True
+[EPISODE END] Step 28272, Length: 22, Success: True
+[EPISODE END] Step 28298, Length: 26, Success: True
+Step 28320: Mean reward: -0.97, Mean length: 35.2, Success rate: 100.00%
+[EPISODE END] Step 28418, Length: 120, Success: False
+----------------------------------
+| time/              |           |
+|    episodes        | 552       |
+|    fps             | 0         |
+|    time_elapsed    | 45579     |
+|    total_timesteps | 28419     |
+| train/             |           |
+|    actor_loss      | 19.5      |
+|    critic_loss     | 0.121     |
+|    ent_coef        | 0.0892    |
+|    ent_coef_loss   | -0.000308 |
+|    learning_rate   | 0.0003    |
+|    n_updates       | 284180    |
+----------------------------------
+Step 28440: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 28538, Length: 120, Success: False
+Step 28560: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 28658, Length: 120, Success: False
+Step 28680: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 28778, Length: 120, Success: False
+Step 28800: Mean reward: -1.00, Mean length: 120.0, Success rate: 0.00%
+[EPISODE END] Step 28801, Length: 23, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 556      |
+|    fps             | 0        |
+|    time_elapsed    | 45895    |
+|    total_timesteps | 28802    |
+| train/             |          |
+|    actor_loss      | 19.5     |
+|    critic_loss     | 0.141    |
+|    ent_coef        | 0.0895   |
+|    ent_coef_loss   | 0.183    |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 288000   |
+---------------------------------
+[EPISODE END] Step 28823, Length: 22, Success: True
+[EPISODE END] Step 28848, Length: 25, Success: True
+[EPISODE END] Step 28870, Length: 22, Success: True
+[EPISODE END] Step 28893, Length: 23, Success: True
+---------------------------------
+| time/              |          |
+|    episodes        | 560      |
+|    fps             | 0        |
+|    time_elapsed    | 45972    |
+|    total_timesteps | 28894    |
+| train/             |          |
+|    actor_loss      | 19.5     |
+|    critic_loss     | 0.145    |
+|    ent_coef        | 0.0898   |
+|    ent_coef_loss   | -0.013   |
+|    learning_rate   | 0.0003   |
+|    n_updates       | 288920   |
+---------------------------------
+[EPISODE END] Step 28916, Length: 23, Success: True
+Step 28920: Mean reward: -0.95, Mean length: 23.0, Success rate: 100.00%
+Evaluating episode 1/20
+Traceback (most recent call last):
+  File "/home/raymond112514/SimplerEnv/simpler_env/train_residual_octo_shaped.py", line 459, in <module>
+    main()
+  File "/home/raymond112514/SimplerEnv/simpler_env/train_residual_octo_shaped.py", line 448, in main
+    model.learn(
+  File "/home/raymond112514/SimplerEnv/stable_baselines3/stable_baselines3/sac/sac.py", line 369, in learn
+    return super().learn(
+  File "/home/raymond112514/SimplerEnv/stable_baselines3/stable_baselines3/common/off_policy_algorithm.py", line 333, in learn
+    rollout = self.collect_rollouts(
+  File "/home/raymond112514/SimplerEnv/stable_baselines3/stable_baselines3/common/off_policy_algorithm.py", line 581, in collect_rollouts
+    if not callback.on_step():
+  File "/home/raymond112514/SimplerEnv/stable_baselines3/stable_baselines3/common/callbacks.py", line 114, in on_step
+    return self._on_step()
+  File "/home/raymond112514/SimplerEnv/simpler_env/train_residual_octo_shaped.py", line 167, in _on_step
+    self.evaluate(self.locals['self'], deterministic=False)
+  File "/home/raymond112514/SimplerEnv/simpler_env/train_residual_octo_shaped.py", line 176, in evaluate
+    obs = self.logging_env.reset()
+  File "/home/raymond112514/SimplerEnv/simpler_env/wrappers/residual_octo_wrapper.py", line 121, in reset
+    raw_action, action = self.octo_models[i].step(obs[i], self.instruction)
+  File "/home/raymond112514/SimplerEnv/simpler_env/policies/octo/octo_model.py", line 159, in step
+    norm_raw_actions = self.model.sample_actions(
+KeyboardInterrupt

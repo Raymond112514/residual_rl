@@ -1,0 +1,23 @@
+2026-01-18 14:24:22,712 INFO    MainThread:939186 [wandb_setup.py:_flush():70] Current SDK version is 0.19.11
+2026-01-18 14:24:22,712 INFO    MainThread:939186 [wandb_setup.py:_flush():70] Configure stats pid to 939186
+2026-01-18 14:24:22,712 INFO    MainThread:939186 [wandb_setup.py:_flush():70] Loading settings from /home/raymond112514/.config/wandb/settings
+2026-01-18 14:24:22,712 INFO    MainThread:939186 [wandb_setup.py:_flush():70] Loading settings from /home/raymond112514/SimplerEnv/simpler_env/wandb/settings
+2026-01-18 14:24:22,712 INFO    MainThread:939186 [wandb_setup.py:_flush():70] Loading settings from environment variables
+2026-01-18 14:24:22,712 INFO    MainThread:939186 [wandb_init.py:setup_run_log_directory():724] Logging user logs to /home/raymond112514/SimplerEnv/simpler_env/wandb/run-20260118_142422-69volxno/logs/debug.log
+2026-01-18 14:24:22,712 INFO    MainThread:939186 [wandb_init.py:setup_run_log_directory():725] Logging internal logs to /home/raymond112514/SimplerEnv/simpler_env/wandb/run-20260118_142422-69volxno/logs/debug-internal.log
+2026-01-18 14:24:22,713 INFO    MainThread:939186 [wandb_init.py:init():852] calling init triggers
+2026-01-18 14:24:22,714 INFO    MainThread:939186 [wandb_init.py:init():857] wandb.init called with sweep_config: {}
+config: {'task': 'widowx_put_eggplant_in_basket', 'max_steps': 120, 'octo_model_type': 'octo-small', 'residual_scale': 0.01, 'action_horizon': 1, 'lr': 0.0003, 'batch_size': 256, 'tau': 0.005, 'train_freq': 2, 'ep_train_freq': False, 'utd': 20, 'discount': 0.99, 'ent_coef': -1, 'target_ent': 0, 'activation': 'tanh', 'use_layer_norm': 1, 'net_arch': [1024, 1024, 1024], 'n_critics': 2, 'standard_gauss_init': False, 'offline_mix_ratio': -1, 'use_classifier': False, 'classifier_weight': 0.1, 'init_rollouts': 20, 'total_timesteps': 1000000, 'use_wandb': True, 'name': '', 'wandb_project': 'simpler_env_residual', 'eval_interval': 1000, 'eval_episodes': 20, 'num_env': 1, '_wandb': {'code_path': 'code/simpler_env/train_residual_octo_shaped.py'}}
+2026-01-18 14:24:22,714 INFO    MainThread:939186 [wandb_init.py:init():893] starting backend
+2026-01-18 14:24:22,714 INFO    MainThread:939186 [wandb_init.py:init():897] sending inform_init request
+2026-01-18 14:24:22,718 INFO    MainThread:939186 [backend.py:_multiprocessing_setup():101] multiprocessing start_methods=fork,spawn,forkserver, using: spawn
+2026-01-18 14:24:22,718 INFO    MainThread:939186 [wandb_init.py:init():907] backend started and connected
+2026-01-18 14:24:22,722 INFO    MainThread:939186 [wandb_init.py:init():1005] updated telemetry
+2026-01-18 14:24:22,733 INFO    MainThread:939186 [wandb_init.py:init():1029] communicating run to backend with 90.0 second timeout
+2026-01-18 14:24:23,253 INFO    MainThread:939186 [wandb_init.py:init():1104] starting run threads in backend
+2026-01-18 14:24:23,505 INFO    MainThread:939186 [wandb_run.py:_console_start():2573] atexit reg
+2026-01-18 14:24:23,506 INFO    MainThread:939186 [wandb_run.py:_redirect():2421] redirect: wrap_raw
+2026-01-18 14:24:23,506 INFO    MainThread:939186 [wandb_run.py:_redirect():2490] Wrapping output streams.
+2026-01-18 14:24:23,506 INFO    MainThread:939186 [wandb_run.py:_redirect():2513] Redirects installed.
+2026-01-18 14:24:23,508 INFO    MainThread:939186 [wandb_init.py:init():1150] run started, returning control to user process
+2026-01-19 03:32:29,664 INFO    MsgRouterThr:939186 [mailbox.py:close():129] [no run ID] Closing mailbox, abandoning 1 handles.
